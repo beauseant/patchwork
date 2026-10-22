@@ -4,6 +4,21 @@
 
 pAtChWoRK builds on components developed in the NextProcurement Project (Open Harmonized and Enriched Public Procurement Platform, European Commission). It uses NLP and large language models to extract, enrich, and explore procurement data, supporting administrators, auditors, and bidders to find and analyze information through semantic search, contract classification, and policy insights.
 
+## PONTE paper: experiments and reproducibility
+
+This repository contains the implementation of PONTE, described in
+
+> L. Calvo-Bartolomé, S. Blanco-Fortes, E. Cedeño, R. Notivol Bezares, O. Corcho, J. Arenas-García.
+> *PONTE: An NLP Pipeline for Transparent and Efficient Procurement.* Submitted to *Knowledge-Based Sy
+stems* (KNOSYS-D-26-16915).
+
+All the code, annotations, and data needed to reproduce the evaluation of the paper are in [`ponte_exp
+eriments/`](ponte_experiments/README.md), which maps each table and figure of the paper to the scripts
+ and files that produce it. The results of the extraction modules were obtained with the code at commi
+t [`0c6a827`](https://github.com/beauseant/patchwork/tree/0c6a827).
+
+The rest of this README describes the deployment of the backend and the frontend.
+
 # Deployment Overview
 
 The application is deployed in two independent stages:

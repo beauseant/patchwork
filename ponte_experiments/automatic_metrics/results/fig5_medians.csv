@@ -1,0 +1,181 @@
+task,panel,series,model,median_rank,n
+extractive,Human,0,mistral-7b,4.5,19
+extractive,Human,0,gemma2-9b,5.0,19
+extractive,Human,0,mixtral-8x22b,5.5,19
+extractive,Human,0,llama3.1-8b,5.25,18
+extractive,Human,0,gpt-4o-mini,5.75,18
+extractive,Human,0,falcon,5.5,19
+extractive,Human,0,qwen3-32b,5.5,19
+extractive,Human,0,llama4-16x17b,5.5,19
+extractive,Human,0,gemma3-4b,6.0,19
+extractive,Human,0,qwen3-8b,7.0,19
+extractive,Human,1,mistral-7b,4.0,19
+extractive,Human,1,gemma2-9b,4.5,19
+extractive,Human,1,mixtral-8x22b,5.0,19
+extractive,Human,1,llama3.1-8b,5.25,18
+extractive,Human,1,gpt-4o-mini,6.0,18
+extractive,Human,1,falcon,5.5,19
+extractive,Human,1,qwen3-32b,5.0,19
+extractive,Human,1,llama4-16x17b,6.0,19
+extractive,Human,1,gemma3-4b,6.5,19
+extractive,Human,1,qwen3-8b,8.0,19
+extractive,ROUGE-L F1,0,mistral-7b,5.0,19
+extractive,ROUGE-L F1,0,gemma2-9b,5.5,19
+extractive,ROUGE-L F1,0,mixtral-8x22b,6.0,19
+extractive,ROUGE-L F1,0,llama3.1-8b,5.0,19
+extractive,ROUGE-L F1,0,gpt-4o-mini,4.0,19
+extractive,ROUGE-L F1,0,falcon,8.0,19
+extractive,ROUGE-L F1,0,qwen3-32b,7.0,19
+extractive,ROUGE-L F1,0,llama4-16x17b,5.5,19
+extractive,ROUGE-L F1,0,gemma3-4b,4.0,19
+extractive,ROUGE-L F1,0,qwen3-8b,5.0,19
+extractive,ROUGE-L F1,1,mistral-7b,4.0,19
+extractive,ROUGE-L F1,1,gemma2-9b,4.0,19
+extractive,ROUGE-L F1,1,mixtral-8x22b,6.0,19
+extractive,ROUGE-L F1,1,llama3.1-8b,5.5,19
+extractive,ROUGE-L F1,1,gpt-4o-mini,5.5,19
+extractive,ROUGE-L F1,1,falcon,6.5,19
+extractive,ROUGE-L F1,1,qwen3-32b,7.0,19
+extractive,ROUGE-L F1,1,llama4-16x17b,4.0,19
+extractive,ROUGE-L F1,1,gemma3-4b,5.0,19
+extractive,ROUGE-L F1,1,qwen3-8b,7.0,19
+extractive,BERTScore F1,0,mistral-7b,6.0,19
+extractive,BERTScore F1,0,gemma2-9b,5.5,19
+extractive,BERTScore F1,0,mixtral-8x22b,6.5,19
+extractive,BERTScore F1,0,llama3.1-8b,4.0,19
+extractive,BERTScore F1,0,gpt-4o-mini,4.0,19
+extractive,BERTScore F1,0,falcon,6.0,19
+extractive,BERTScore F1,0,qwen3-32b,7.5,19
+extractive,BERTScore F1,0,llama4-16x17b,5.0,19
+extractive,BERTScore F1,0,gemma3-4b,4.0,19
+extractive,BERTScore F1,0,qwen3-8b,6.0,19
+extractive,BERTScore F1,1,mistral-7b,2.5,19
+extractive,BERTScore F1,1,gemma2-9b,5.0,19
+extractive,BERTScore F1,1,mixtral-8x22b,5.0,19
+extractive,BERTScore F1,1,llama3.1-8b,3.5,19
+extractive,BERTScore F1,1,gpt-4o-mini,6.0,19
+extractive,BERTScore F1,1,falcon,5.0,19
+extractive,BERTScore F1,1,qwen3-32b,7.5,19
+extractive,BERTScore F1,1,llama4-16x17b,5.0,19
+extractive,BERTScore F1,1,gemma3-4b,6.0,19
+extractive,BERTScore F1,1,qwen3-8b,7.0,19
+extractive,Token F1,0,mistral-7b,4.5,19
+extractive,Token F1,0,gemma2-9b,5.5,19
+extractive,Token F1,0,mixtral-8x22b,5.5,19
+extractive,Token F1,0,llama3.1-8b,4.5,19
+extractive,Token F1,0,gpt-4o-mini,4.0,19
+extractive,Token F1,0,falcon,7.0,19
+extractive,Token F1,0,qwen3-32b,7.0,19
+extractive,Token F1,0,llama4-16x17b,4.5,19
+extractive,Token F1,0,gemma3-4b,4.0,19
+extractive,Token F1,0,qwen3-8b,5.5,19
+extractive,Token F1,1,mistral-7b,4.0,19
+extractive,Token F1,1,gemma2-9b,4.0,19
+extractive,Token F1,1,mixtral-8x22b,4.5,19
+extractive,Token F1,1,llama3.1-8b,5.5,19
+extractive,Token F1,1,gpt-4o-mini,5.5,19
+extractive,Token F1,1,falcon,7.0,19
+extractive,Token F1,1,qwen3-32b,7.0,19
+extractive,Token F1,1,llama4-16x17b,5.0,19
+extractive,Token F1,1,gemma3-4b,6.0,19
+extractive,Token F1,1,qwen3-8b,7.0,19
+extractive,Length (words),0,mistral-7b,5.5,19
+extractive,Length (words),0,gemma2-9b,4.5,19
+extractive,Length (words),0,mixtral-8x22b,3.0,19
+extractive,Length (words),0,llama3.1-8b,6.0,19
+extractive,Length (words),0,gpt-4o-mini,6.5,19
+extractive,Length (words),0,falcon,4.5,19
+extractive,Length (words),0,qwen3-32b,4.0,19
+extractive,Length (words),0,llama4-16x17b,7.0,19
+extractive,Length (words),0,gemma3-4b,8.5,19
+extractive,Length (words),0,qwen3-8b,5.5,19
+generative,Human,0,qwen3-32b,3.0,19
+generative,Human,0,mixtral-8x22b,4.0,19
+generative,Human,0,gpt-4o-mini,4.0,18
+generative,Human,0,qwen3-8b,3.0,19
+generative,Human,0,mistral-7b,5.0,19
+generative,Human,0,llama4-16x17b,5.0,19
+generative,Human,0,gemma2-9b,6.0,19
+generative,Human,0,llama3.1-8b,8.0,19
+generative,Human,0,gemma3-4b,9.0,19
+generative,Human,0,falcon,9.0,19
+generative,Human,1,qwen3-32b,2.5,19
+generative,Human,1,mixtral-8x22b,2.5,19
+generative,Human,1,gpt-4o-mini,4.25,18
+generative,Human,1,qwen3-8b,3.5,19
+generative,Human,1,mistral-7b,4.0,19
+generative,Human,1,llama4-16x17b,6.0,19
+generative,Human,1,gemma2-9b,5.5,19
+generative,Human,1,llama3.1-8b,9.0,19
+generative,Human,1,gemma3-4b,9.0,19
+generative,Human,1,falcon,9.0,19
+generative,ROUGE-L F1,0,qwen3-32b,7.0,19
+generative,ROUGE-L F1,0,mixtral-8x22b,8.0,19
+generative,ROUGE-L F1,0,gpt-4o-mini,6.0,19
+generative,ROUGE-L F1,0,qwen3-8b,7.0,19
+generative,ROUGE-L F1,0,mistral-7b,9.0,19
+generative,ROUGE-L F1,0,llama4-16x17b,9.0,19
+generative,ROUGE-L F1,0,gemma2-9b,5.0,19
+generative,ROUGE-L F1,0,llama3.1-8b,2.0,19
+generative,ROUGE-L F1,0,gemma3-4b,2.0,19
+generative,ROUGE-L F1,0,falcon,2.0,19
+generative,ROUGE-L F1,1,qwen3-32b,4.0,19
+generative,ROUGE-L F1,1,mixtral-8x22b,8.0,19
+generative,ROUGE-L F1,1,gpt-4o-mini,6.0,19
+generative,ROUGE-L F1,1,qwen3-8b,7.0,19
+generative,ROUGE-L F1,1,mistral-7b,8.0,19
+generative,ROUGE-L F1,1,llama4-16x17b,5.0,19
+generative,ROUGE-L F1,1,gemma2-9b,5.0,19
+generative,ROUGE-L F1,1,llama3.1-8b,6.0,19
+generative,ROUGE-L F1,1,gemma3-4b,2.0,19
+generative,ROUGE-L F1,1,falcon,3.0,19
+generative,BERTScore F1,0,qwen3-32b,7.0,19
+generative,BERTScore F1,0,mixtral-8x22b,8.0,19
+generative,BERTScore F1,0,gpt-4o-mini,5.0,19
+generative,BERTScore F1,0,qwen3-8b,6.0,19
+generative,BERTScore F1,0,mistral-7b,8.0,19
+generative,BERTScore F1,0,llama4-16x17b,5.0,19
+generative,BERTScore F1,0,gemma2-9b,6.0,19
+generative,BERTScore F1,0,llama3.1-8b,2.0,19
+generative,BERTScore F1,0,gemma3-4b,2.0,19
+generative,BERTScore F1,0,falcon,2.0,19
+generative,BERTScore F1,1,qwen3-32b,6.0,19
+generative,BERTScore F1,1,mixtral-8x22b,7.0,19
+generative,BERTScore F1,1,gpt-4o-mini,5.0,19
+generative,BERTScore F1,1,qwen3-8b,6.0,19
+generative,BERTScore F1,1,mistral-7b,8.0,19
+generative,BERTScore F1,1,llama4-16x17b,7.0,19
+generative,BERTScore F1,1,gemma2-9b,7.0,19
+generative,BERTScore F1,1,llama3.1-8b,3.0,19
+generative,BERTScore F1,1,gemma3-4b,3.0,19
+generative,BERTScore F1,1,falcon,4.0,19
+generative,Token F1,0,qwen3-32b,6.0,19
+generative,Token F1,0,mixtral-8x22b,7.0,19
+generative,Token F1,0,gpt-4o-mini,7.0,19
+generative,Token F1,0,qwen3-8b,5.0,19
+generative,Token F1,0,mistral-7b,7.0,19
+generative,Token F1,0,llama4-16x17b,8.0,19
+generative,Token F1,0,gemma2-9b,7.0,19
+generative,Token F1,0,llama3.1-8b,2.0,19
+generative,Token F1,0,gemma3-4b,2.0,19
+generative,Token F1,0,falcon,2.0,19
+generative,Token F1,1,qwen3-32b,6.0,19
+generative,Token F1,1,mixtral-8x22b,8.0,19
+generative,Token F1,1,gpt-4o-mini,7.0,19
+generative,Token F1,1,qwen3-8b,6.0,19
+generative,Token F1,1,mistral-7b,7.0,19
+generative,Token F1,1,llama4-16x17b,4.0,19
+generative,Token F1,1,gemma2-9b,6.0,19
+generative,Token F1,1,llama3.1-8b,3.0,19
+generative,Token F1,1,gemma3-4b,2.0,19
+generative,Token F1,1,falcon,3.0,19
+generative,Length (words),0,qwen3-32b,3.0,19
+generative,Length (words),0,mixtral-8x22b,3.0,19
+generative,Length (words),0,gpt-4o-mini,4.0,19
+generative,Length (words),0,qwen3-8b,6.0,19
+generative,Length (words),0,mistral-7b,3.5,19
+generative,Length (words),0,llama4-16x17b,4.0,19
+generative,Length (words),0,gemma2-9b,6.0,19
+generative,Length (words),0,llama3.1-8b,9.0,19
+generative,Length (words),0,gemma3-4b,9.0,19
+generative,Length (words),0,falcon,9.0,19

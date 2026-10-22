@@ -1,0 +1,181 @@
+category,panel,series,model,median_rank,n
+Award criteria,Human,0,llama-4-16x17b,4.25,18
+Award criteria,Human,0,qwen-3-32b,4.25,18
+Award criteria,Human,0,mixtral-8x22b,2.0,17
+Award criteria,Human,0,llama-3.1-8b,4.5,19
+Award criteria,Human,0,mistral-7b,6.0,19
+Award criteria,Human,0,qwen-3-8b,4.0,18
+Award criteria,Human,0,gpt-4o-mini,5.0,17
+Award criteria,Human,0,gemma-2-9b,7.0,19
+Award criteria,Human,0,gemma-3-4b,8.0,19
+Award criteria,Human,0,falcon-10b,7.5,15
+Award criteria,Human,1,llama-4-16x17b,3.5,18
+Award criteria,Human,1,qwen-3-32b,4.0,18
+Award criteria,Human,1,mixtral-8x22b,4.0,17
+Award criteria,Human,1,llama-3.1-8b,5.5,19
+Award criteria,Human,1,mistral-7b,5.0,19
+Award criteria,Human,1,qwen-3-8b,3.75,18
+Award criteria,Human,1,gpt-4o-mini,5.0,17
+Award criteria,Human,1,gemma-2-9b,7.5,19
+Award criteria,Human,1,gemma-3-4b,6.0,19
+Award criteria,Human,1,falcon-10b,8.5,15
+Award criteria,ROUGE-L F1,0,llama-4-16x17b,5.0,844
+Award criteria,ROUGE-L F1,0,qwen-3-32b,3.0,844
+Award criteria,ROUGE-L F1,0,mixtral-8x22b,5.0,844
+Award criteria,ROUGE-L F1,0,llama-3.1-8b,7.0,844
+Award criteria,ROUGE-L F1,0,mistral-7b,7.25,844
+Award criteria,ROUGE-L F1,0,qwen-3-8b,3.0,844
+Award criteria,ROUGE-L F1,0,gpt-4o-mini,3.0,844
+Award criteria,ROUGE-L F1,0,gemma-2-9b,7.0,844
+Award criteria,ROUGE-L F1,0,gemma-3-4b,6.0,844
+Award criteria,ROUGE-L F1,0,falcon-10b,7.0,844
+Award criteria,BERTScore F1,0,llama-4-16x17b,6.0,844
+Award criteria,BERTScore F1,0,qwen-3-32b,3.0,844
+Award criteria,BERTScore F1,0,mixtral-8x22b,4.0,844
+Award criteria,BERTScore F1,0,llama-3.1-8b,7.0,844
+Award criteria,BERTScore F1,0,mistral-7b,7.0,844
+Award criteria,BERTScore F1,0,qwen-3-8b,3.0,844
+Award criteria,BERTScore F1,0,gpt-4o-mini,3.0,844
+Award criteria,BERTScore F1,0,gemma-2-9b,5.0,844
+Award criteria,BERTScore F1,0,gemma-3-4b,8.0,844
+Award criteria,BERTScore F1,0,falcon-10b,8.0,844
+Award criteria,Token F1,0,llama-4-16x17b,7.0,844
+Award criteria,Token F1,0,qwen-3-32b,3.0,844
+Award criteria,Token F1,0,mixtral-8x22b,4.0,844
+Award criteria,Token F1,0,llama-3.1-8b,7.0,844
+Award criteria,Token F1,0,mistral-7b,7.0,844
+Award criteria,Token F1,0,qwen-3-8b,2.0,844
+Award criteria,Token F1,0,gpt-4o-mini,1.0,844
+Award criteria,Token F1,0,gemma-2-9b,8.0,844
+Award criteria,Token F1,0,gemma-3-4b,7.0,844
+Award criteria,Token F1,0,falcon-10b,8.0,844
+Award criteria,Length (words),0,llama-4-16x17b,4.0,844
+Award criteria,Length (words),0,qwen-3-32b,6.0,844
+Award criteria,Length (words),0,mixtral-8x22b,6.0,844
+Award criteria,Length (words),0,llama-3.1-8b,7.0,844
+Award criteria,Length (words),0,mistral-7b,7.0,844
+Award criteria,Length (words),0,qwen-3-8b,2.0,844
+Award criteria,Length (words),0,gpt-4o-mini,3.0,844
+Award criteria,Length (words),0,gemma-2-9b,9.0,844
+Award criteria,Length (words),0,gemma-3-4b,6.0,844
+Award criteria,Length (words),0,falcon-10b,7.0,844
+Solvency criteria,Human,0,qwen-3-32b,3.0,18
+Solvency criteria,Human,0,qwen-3-8b,3.0,19
+Solvency criteria,Human,0,llama-4-16x17b,4.5,19
+Solvency criteria,Human,0,mixtral-8x22b,4.0,19
+Solvency criteria,Human,0,llama-3.1-8b,5.0,19
+Solvency criteria,Human,0,mistral-7b,6.0,19
+Solvency criteria,Human,0,gpt-4o-mini,6.0,15
+Solvency criteria,Human,0,gemma-3-4b,8.0,19
+Solvency criteria,Human,0,gemma-2-9b,8.0,19
+Solvency criteria,Human,0,falcon-10b,8.25,18
+Solvency criteria,Human,1,qwen-3-32b,4.0,18
+Solvency criteria,Human,1,qwen-3-8b,3.0,19
+Solvency criteria,Human,1,llama-4-16x17b,2.0,19
+Solvency criteria,Human,1,mixtral-8x22b,4.0,19
+Solvency criteria,Human,1,llama-3.1-8b,4.5,19
+Solvency criteria,Human,1,mistral-7b,6.5,19
+Solvency criteria,Human,1,gpt-4o-mini,8.0,15
+Solvency criteria,Human,1,gemma-3-4b,6.5,19
+Solvency criteria,Human,1,gemma-2-9b,8.0,19
+Solvency criteria,Human,1,falcon-10b,8.25,18
+Solvency criteria,ROUGE-L F1,0,qwen-3-32b,3.0,783
+Solvency criteria,ROUGE-L F1,0,qwen-3-8b,3.5,783
+Solvency criteria,ROUGE-L F1,0,llama-4-16x17b,6.0,783
+Solvency criteria,ROUGE-L F1,0,mixtral-8x22b,4.0,783
+Solvency criteria,ROUGE-L F1,0,llama-3.1-8b,7.0,783
+Solvency criteria,ROUGE-L F1,0,mistral-7b,7.0,783
+Solvency criteria,ROUGE-L F1,0,gpt-4o-mini,3.0,783
+Solvency criteria,ROUGE-L F1,0,gemma-3-4b,6.0,783
+Solvency criteria,ROUGE-L F1,0,gemma-2-9b,6.0,783
+Solvency criteria,ROUGE-L F1,0,falcon-10b,8.0,783
+Solvency criteria,BERTScore F1,0,qwen-3-32b,4.0,783
+Solvency criteria,BERTScore F1,0,qwen-3-8b,4.0,783
+Solvency criteria,BERTScore F1,0,llama-4-16x17b,6.0,783
+Solvency criteria,BERTScore F1,0,mixtral-8x22b,4.0,783
+Solvency criteria,BERTScore F1,0,llama-3.1-8b,7.0,783
+Solvency criteria,BERTScore F1,0,mistral-7b,6.0,783
+Solvency criteria,BERTScore F1,0,gpt-4o-mini,4.0,783
+Solvency criteria,BERTScore F1,0,gemma-3-4b,9.0,783
+Solvency criteria,BERTScore F1,0,gemma-2-9b,5.0,783
+Solvency criteria,BERTScore F1,0,falcon-10b,6.0,783
+Solvency criteria,Token F1,0,qwen-3-32b,3.0,783
+Solvency criteria,Token F1,0,qwen-3-8b,2.0,783
+Solvency criteria,Token F1,0,llama-4-16x17b,7.0,783
+Solvency criteria,Token F1,0,mixtral-8x22b,4.0,783
+Solvency criteria,Token F1,0,llama-3.1-8b,7.0,783
+Solvency criteria,Token F1,0,mistral-7b,7.0,783
+Solvency criteria,Token F1,0,gpt-4o-mini,2.0,783
+Solvency criteria,Token F1,0,gemma-3-4b,7.0,783
+Solvency criteria,Token F1,0,gemma-2-9b,6.0,783
+Solvency criteria,Token F1,0,falcon-10b,8.0,783
+Solvency criteria,Length (words),0,qwen-3-32b,5.0,783
+Solvency criteria,Length (words),0,qwen-3-8b,1.0,783
+Solvency criteria,Length (words),0,llama-4-16x17b,4.0,783
+Solvency criteria,Length (words),0,mixtral-8x22b,4.0,783
+Solvency criteria,Length (words),0,llama-3.1-8b,7.0,783
+Solvency criteria,Length (words),0,mistral-7b,8.0,783
+Solvency criteria,Length (words),0,gpt-4o-mini,3.0,783
+Solvency criteria,Length (words),0,gemma-3-4b,7.0,783
+Solvency criteria,Length (words),0,gemma-2-9b,9.0,783
+Solvency criteria,Length (words),0,falcon-10b,7.0,783
+Special conditions,Human,0,qwen-3-32b,2.5,15
+Special conditions,Human,0,llama-4-16x17b,5.0,19
+Special conditions,Human,0,mixtral-8x22b,3.0,18
+Special conditions,Human,0,mistral-7b,4.5,19
+Special conditions,Human,0,qwen-3-8b,4.5,16
+Special conditions,Human,0,gpt-4o-mini,6.0,17
+Special conditions,Human,0,gemma-2-9b,4.75,18
+Special conditions,Human,0,llama-3.1-8b,6.0,19
+Special conditions,Human,0,gemma-3-4b,7.0,19
+Special conditions,Human,0,falcon-10b,7.5,16
+Special conditions,Human,1,qwen-3-32b,2.0,15
+Special conditions,Human,1,llama-4-16x17b,3.0,19
+Special conditions,Human,1,mixtral-8x22b,3.0,18
+Special conditions,Human,1,mistral-7b,5.0,19
+Special conditions,Human,1,qwen-3-8b,4.0,16
+Special conditions,Human,1,gpt-4o-mini,7.0,17
+Special conditions,Human,1,gemma-2-9b,7.75,18
+Special conditions,Human,1,llama-3.1-8b,6.5,19
+Special conditions,Human,1,gemma-3-4b,6.5,19
+Special conditions,Human,1,falcon-10b,7.0,16
+Special conditions,ROUGE-L F1,0,qwen-3-32b,7.0,569
+Special conditions,ROUGE-L F1,0,llama-4-16x17b,5.0,569
+Special conditions,ROUGE-L F1,0,mixtral-8x22b,5.0,569
+Special conditions,ROUGE-L F1,0,mistral-7b,6.0,569
+Special conditions,ROUGE-L F1,0,qwen-3-8b,3.0,569
+Special conditions,ROUGE-L F1,0,gpt-4o-mini,4.0,569
+Special conditions,ROUGE-L F1,0,gemma-2-9b,7.0,569
+Special conditions,ROUGE-L F1,0,llama-3.1-8b,5.0,569
+Special conditions,ROUGE-L F1,0,gemma-3-4b,6.0,569
+Special conditions,ROUGE-L F1,0,falcon-10b,7.0,569
+Special conditions,BERTScore F1,0,qwen-3-32b,6.0,569
+Special conditions,BERTScore F1,0,llama-4-16x17b,5.0,569
+Special conditions,BERTScore F1,0,mixtral-8x22b,4.0,569
+Special conditions,BERTScore F1,0,mistral-7b,6.0,569
+Special conditions,BERTScore F1,0,qwen-3-8b,4.0,569
+Special conditions,BERTScore F1,0,gpt-4o-mini,4.0,569
+Special conditions,BERTScore F1,0,gemma-2-9b,6.0,569
+Special conditions,BERTScore F1,0,llama-3.1-8b,6.0,569
+Special conditions,BERTScore F1,0,gemma-3-4b,8.0,569
+Special conditions,BERTScore F1,0,falcon-10b,7.0,569
+Special conditions,Token F1,0,qwen-3-32b,6.0,569
+Special conditions,Token F1,0,llama-4-16x17b,6.0,569
+Special conditions,Token F1,0,mixtral-8x22b,3.0,569
+Special conditions,Token F1,0,mistral-7b,6.0,569
+Special conditions,Token F1,0,qwen-3-8b,1.0,569
+Special conditions,Token F1,0,gpt-4o-mini,3.0,569
+Special conditions,Token F1,0,gemma-2-9b,8.0,569
+Special conditions,Token F1,0,llama-3.1-8b,6.0,569
+Special conditions,Token F1,0,gemma-3-4b,7.0,569
+Special conditions,Token F1,0,falcon-10b,8.0,569
+Special conditions,Length (words),0,qwen-3-32b,8.0,569
+Special conditions,Length (words),0,llama-4-16x17b,3.0,569
+Special conditions,Length (words),0,mixtral-8x22b,4.0,569
+Special conditions,Length (words),0,mistral-7b,6.0,569
+Special conditions,Length (words),0,qwen-3-8b,1.0,569
+Special conditions,Length (words),0,gpt-4o-mini,6.0,569
+Special conditions,Length (words),0,gemma-2-9b,8.0,569
+Special conditions,Length (words),0,llama-3.1-8b,6.0,569
+Special conditions,Length (words),0,gemma-3-4b,7.0,569
+Special conditions,Length (words),0,falcon-10b,7.0,569

@@ -1,0 +1,856 @@
+id,licitacion,categoria,place_id,model_a,model_b,seed
+001,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,falcon3_10b,gpt-4o-mini,42
+002,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,mistral_7b,mixtral_8x22b,42
+003,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma3_4b,mixtral_8x22b,42
+004,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,qwen3_32b,42
+005,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,falcon3_10b,qwen3_32b,42
+006,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,mixtral_8x22b,42
+007,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,falcon3_10b,llama_3_1_8b,42
+008,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,mistral_7b,42
+009,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,mixtral_8x22b,42
+010,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,llama4_16x17b,42
+011,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,qwen3_32b,42
+012,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,mistral_7b,qwen3_32b,42
+013,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gpt-4o-mini,llama_3_1_8b,42
+014,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gpt-4o-mini,mistral_7b,42
+015,1,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,mistral_7b,qwen3_8b,42
+016,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,qwen3_8b,42
+017,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,falcon3_10b,llama_3_1_8b,42
+018,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,gemma3_4b,42
+019,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,llama_3_1_8b,42
+020,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,qwen3_8b,42
+021,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama4_16x17b,qwen3_8b,42
+022,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,falcon3_10b,mixtral_8x22b,42
+023,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,mixtral_8x22b,42
+024,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,falcon3_10b,gemma3_4b,42
+025,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,mistral_7b,qwen3_8b,42
+026,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,qwen3_32b,42
+027,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma3_4b,qwen3_8b,42
+028,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,mixtral_8x22b,42
+029,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,mixtral_8x22b,qwen3_8b,42
+030,1,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,llama4_16x17b,42
+031,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,mixtral_8x22b,qwen3_8b,42
+032,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,mixtral_8x22b,42
+033,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,mistral_7b,42
+034,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,gpt-4o-mini,42
+035,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma2_9b,qwen3_8b,42
+036,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma3_4b,mistral_7b,42
+037,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma3_4b,mixtral_8x22b,42
+038,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,mixtral_8x22b,42
+039,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,mistral_7b,mixtral_8x22b,42
+040,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama_3_1_8b,llama4_16x17b,42
+041,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gpt-4o-mini,mistral_7b,42
+042,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma3_4b,qwen3_8b,42
+043,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gemma3_4b,llama_3_1_8b,42
+044,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,llama4_16x17b,mistral_7b,42
+045,1,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14588585,gpt-4o-mini,llama4_16x17b,42
+046,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama4_16x17b,qwen3_8b,42
+047,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama4_16x17b,mistral_7b,42
+048,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma3_4b,llama4_16x17b,42
+049,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,mistral_7b,qwen3_8b,42
+050,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gpt-4o-mini,qwen3_32b,42
+051,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,qwen3_32b,qwen3_8b,42
+052,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gpt-4o-mini,mistral_7b,42
+053,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama_3_1_8b,mistral_7b,42
+054,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gpt-4o-mini,qwen3_8b,42
+055,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama4_16x17b,mixtral_8x22b,42
+056,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma3_4b,gpt-4o-mini,42
+057,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma2_9b,qwen3_8b,42
+058,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama_3_1_8b,llama4_16x17b,42
+059,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma2_9b,qwen3_32b,42
+060,2,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma2_9b,mistral_7b,42
+061,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gpt-4o-mini,llama4_16x17b,42
+062,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,mixtral_8x22b,qwen3_32b,42
+063,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama_3_1_8b,mixtral_8x22b,42
+064,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma2_9b,qwen3_32b,42
+065,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gpt-4o-mini,mixtral_8x22b,42
+066,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gpt-4o-mini,llama_3_1_8b,42
+067,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,mistral_7b,qwen3_32b,42
+068,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,falcon3_10b,qwen3_8b,42
+069,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,falcon3_10b,gemma3_4b,42
+070,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama4_16x17b,mixtral_8x22b,42
+071,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,falcon3_10b,llama_3_1_8b,42
+072,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma3_4b,qwen3_32b,42
+073,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma3_4b,gpt-4o-mini,42
+074,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,falcon3_10b,llama4_16x17b,42
+075,2,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama_3_1_8b,qwen3_32b,42
+076,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gpt-4o-mini,mixtral_8x22b,42
+077,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama_3_1_8b,qwen3_8b,42
+078,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma2_9b,gpt-4o-mini,42
+079,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,mistral_7b,qwen3_32b,42
+080,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma3_4b,qwen3_8b,42
+081,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gpt-4o-mini,mistral_7b,42
+082,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma3_4b,qwen3_32b,42
+083,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,falcon3_10b,gemma3_4b,42
+084,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,falcon3_10b,qwen3_32b,42
+085,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma2_9b,llama_3_1_8b,42
+086,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,falcon3_10b,mistral_7b,42
+087,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,falcon3_10b,gpt-4o-mini,42
+088,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama_3_1_8b,llama4_16x17b,42
+089,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,gemma3_4b,gpt-4o-mini,42
+090,2,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051735,llama4_16x17b,mistral_7b,42
+091,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,mistral_7b,42
+092,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama_3_1_8b,qwen3_8b,42
+093,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,llama_3_1_8b,42
+094,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma2_9b,mixtral_8x22b,42
+095,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma2_9b,gpt-4o-mini,42
+096,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,mistral_7b,qwen3_8b,42
+097,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,qwen3_32b,42
+098,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,qwen3_8b,42
+099,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,mixtral_8x22b,42
+100,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma2_9b,qwen3_8b,42
+101,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,mistral_7b,42
+102,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama4_16x17b,qwen3_32b,42
+103,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,llama4_16x17b,42
+104,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gpt-4o-mini,mixtral_8x22b,42
+105,3,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama_3_1_8b,mistral_7b,42
+106,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gpt-4o-mini,mixtral_8x22b,42
+107,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama_3_1_8b,qwen3_32b,42
+108,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,llama_3_1_8b,42
+109,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,mixtral_8x22b,42
+110,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,llama_3_1_8b,42
+111,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gpt-4o-mini,llama4_16x17b,42
+112,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama_3_1_8b,llama4_16x17b,42
+113,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama_3_1_8b,mistral_7b,42
+114,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,llama4_16x17b,42
+115,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,qwen3_8b,42
+116,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama4_16x17b,qwen3_32b,42
+117,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma2_9b,gemma3_4b,42
+118,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma2_9b,mixtral_8x22b,42
+119,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma2_9b,llama_3_1_8b,42
+120,3,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gpt-4o-mini,qwen3_32b,42
+121,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gpt-4o-mini,mixtral_8x22b,42
+122,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,llama4_16x17b,42
+123,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama_3_1_8b,mistral_7b,42
+124,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,mistral_7b,42
+125,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,mistral_7b,mixtral_8x22b,42
+126,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gpt-4o-mini,qwen3_32b,42
+127,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama4_16x17b,mistral_7b,42
+128,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,llama_3_1_8b,42
+129,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,gpt-4o-mini,42
+130,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma3_4b,llama4_16x17b,42
+131,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,llama_3_1_8b,llama4_16x17b,42
+132,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma2_9b,llama4_16x17b,42
+133,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,falcon3_10b,gemma2_9b,42
+134,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gpt-4o-mini,llama_3_1_8b,42
+135,3,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233263,gemma2_9b,gemma3_4b,42
+136,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama4_16x17b,qwen3_8b,42
+137,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,llama_3_1_8b,42
+138,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,gemma3_4b,42
+139,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama_3_1_8b,llama4_16x17b,42
+140,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,mixtral_8x22b,42
+141,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,qwen3_8b,42
+142,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,mixtral_8x22b,42
+143,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,llama_3_1_8b,42
+144,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,llama4_16x17b,42
+145,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,mistral_7b,42
+146,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama_3_1_8b,qwen3_32b,42
+147,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,mistral_7b,qwen3_8b,42
+148,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,mistral_7b,42
+149,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,gemma2_9b,42
+150,4,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,qwen3_8b,42
+151,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,mixtral_8x22b,qwen3_32b,42
+152,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,llama_3_1_8b,42
+153,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,mistral_7b,mixtral_8x22b,42
+154,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gpt-4o-mini,llama_3_1_8b,42
+155,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama_3_1_8b,qwen3_8b,42
+156,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama4_16x17b,qwen3_8b,42
+157,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,mixtral_8x22b,42
+158,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gpt-4o-mini,llama4_16x17b,42
+159,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,gemma2_9b,42
+160,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama4_16x17b,mixtral_8x22b,42
+161,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,qwen3_8b,42
+162,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,llama_3_1_8b,42
+163,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,qwen3_8b,42
+164,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,llama4_16x17b,42
+165,4,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama_3_1_8b,mistral_7b,42
+166,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,qwen3_8b,42
+167,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,gemma3_4b,42
+168,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama4_16x17b,qwen3_32b,42
+169,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,gpt-4o-mini,42
+170,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,qwen3_32b,qwen3_8b,42
+171,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,mistral_7b,42
+172,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama_3_1_8b,mixtral_8x22b,42
+173,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,qwen3_32b,42
+174,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,llama4_16x17b,mistral_7b,42
+175,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,mistral_7b,42
+176,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,llama_3_1_8b,42
+177,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma3_4b,mistral_7b,42
+178,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,gemma2_9b,qwen3_32b,42
+179,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,mistral_7b,qwen3_8b,42
+180,4,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13736454,falcon3_10b,qwen3_8b,42
+181,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,mistral_7b,qwen3_8b,42
+182,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama4_16x17b,qwen3_8b,42
+183,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,mistral_7b,mixtral_8x22b,42
+184,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,llama_3_1_8b,42
+185,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,qwen3_32b,qwen3_8b,42
+186,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama4_16x17b,qwen3_32b,42
+187,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma2_9b,gpt-4o-mini,42
+188,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma3_4b,gpt-4o-mini,42
+189,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama4_16x17b,mixtral_8x22b,42
+190,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,mistral_7b,42
+191,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,gemma3_4b,42
+192,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma2_9b,qwen3_32b,42
+193,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama4_16x17b,mistral_7b,42
+194,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama_3_1_8b,mistral_7b,42
+195,5,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,mixtral_8x22b,qwen3_8b,42
+196,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama4_16x17b,qwen3_32b,42
+197,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,gemma3_4b,42
+198,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,qwen3_32b,qwen3_8b,42
+199,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,gemma2_9b,42
+200,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,mixtral_8x22b,42
+201,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama_3_1_8b,mixtral_8x22b,42
+202,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama4_16x17b,mixtral_8x22b,42
+203,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,mixtral_8x22b,qwen3_8b,42
+204,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,qwen3_8b,42
+205,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma2_9b,llama4_16x17b,42
+206,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma3_4b,qwen3_8b,42
+207,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,mistral_7b,qwen3_32b,42
+208,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,gpt-4o-mini,42
+209,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,llama4_16x17b,42
+210,5,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama_3_1_8b,qwen3_8b,42
+211,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,llama4_16x17b,42
+212,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma3_4b,qwen3_32b,42
+213,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma2_9b,gpt-4o-mini,42
+214,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,mixtral_8x22b,42
+215,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,gemma2_9b,42
+216,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gpt-4o-mini,mixtral_8x22b,42
+217,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,mistral_7b,qwen3_8b,42
+218,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma2_9b,mistral_7b,42
+219,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,gemma2_9b,llama4_16x17b,42
+220,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama4_16x17b,qwen3_8b,42
+221,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,llama_3_1_8b,llama4_16x17b,42
+222,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,qwen3_8b,42
+223,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,falcon3_10b,mistral_7b,42
+224,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,qwen3_32b,qwen3_8b,42
+225,5,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13480336,mistral_7b,mixtral_8x22b,42
+226,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,llama4_16x17b,42
+227,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma2_9b,mistral_7b,42
+228,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama_3_1_8b,llama4_16x17b,42
+229,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gpt-4o-mini,mixtral_8x22b,42
+230,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,falcon3_10b,gpt-4o-mini,42
+231,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,mistral_7b,qwen3_8b,42
+232,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,falcon3_10b,mistral_7b,42
+233,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,mistral_7b,42
+234,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,llama_3_1_8b,42
+235,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama4_16x17b,mistral_7b,42
+236,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,qwen3_32b,42
+237,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,falcon3_10b,llama_3_1_8b,42
+238,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma2_9b,llama_3_1_8b,42
+239,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,mixtral_8x22b,qwen3_32b,42
+240,6,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma2_9b,llama4_16x17b,42
+241,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,falcon3_10b,gemma2_9b,42
+242,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gpt-4o-mini,qwen3_8b,42
+243,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama4_16x17b,qwen3_32b,42
+244,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama_3_1_8b,qwen3_32b,42
+245,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gpt-4o-mini,mixtral_8x22b,42
+246,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,llama_3_1_8b,42
+247,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama_3_1_8b,mixtral_8x22b,42
+248,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama4_16x17b,mixtral_8x22b,42
+249,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,falcon3_10b,mistral_7b,42
+250,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,mixtral_8x22b,qwen3_8b,42
+251,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma2_9b,qwen3_8b,42
+252,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,mistral_7b,42
+253,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gpt-4o-mini,mistral_7b,42
+254,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,falcon3_10b,mixtral_8x22b,42
+255,6,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama_3_1_8b,llama4_16x17b,42
+256,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,qwen3_8b,42
+257,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama_3_1_8b,qwen3_32b,42
+258,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma2_9b,gemma3_4b,42
+259,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,qwen3_32b,qwen3_8b,42
+260,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma2_9b,mistral_7b,42
+261,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama4_16x17b,qwen3_32b,42
+262,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma2_9b,qwen3_32b,42
+263,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,llama_3_1_8b,42
+264,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama4_16x17b,mistral_7b,42
+265,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma2_9b,llama_3_1_8b,42
+266,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama4_16x17b,qwen3_8b,42
+267,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gpt-4o-mini,llama4_16x17b,42
+268,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,gemma3_4b,llama4_16x17b,42
+269,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,falcon3_10b,llama4_16x17b,42
+270,6,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15439299,llama_3_1_8b,qwen3_8b,42
+271,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama4_16x17b,mixtral_8x22b,42
+272,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,mixtral_8x22b,42
+273,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,llama4_16x17b,42
+274,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,mixtral_8x22b,42
+275,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gpt-4o-mini,llama_3_1_8b,42
+276,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,llama_3_1_8b,42
+277,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama_3_1_8b,mistral_7b,42
+278,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gpt-4o-mini,llama4_16x17b,42
+279,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama_3_1_8b,llama4_16x17b,42
+280,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,mistral_7b,42
+281,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama4_16x17b,mistral_7b,42
+282,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,llama4_16x17b,42
+283,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,gpt-4o-mini,42
+284,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gpt-4o-mini,mistral_7b,42
+285,7,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,gpt-4o-mini,42
+286,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,qwen3_8b,42
+287,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama4_16x17b,qwen3_8b,42
+288,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,mistral_7b,qwen3_8b,42
+289,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,llama_3_1_8b,42
+290,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama4_16x17b,mistral_7b,42
+291,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,falcon3_10b,mistral_7b,42
+292,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama_3_1_8b,mixtral_8x22b,42
+293,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,falcon3_10b,mixtral_8x22b,42
+294,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,mistral_7b,42
+295,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,llama4_16x17b,42
+296,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,falcon3_10b,gemma3_4b,42
+297,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,qwen3_8b,42
+298,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama_3_1_8b,llama4_16x17b,42
+299,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,falcon3_10b,qwen3_8b,42
+300,7,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,mixtral_8x22b,42
+301,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama_3_1_8b,mixtral_8x22b,42
+302,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,mistral_7b,qwen3_32b,42
+303,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,mixtral_8x22b,42
+304,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,llama_3_1_8b,42
+305,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma3_4b,mistral_7b,42
+306,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,mixtral_8x22b,42
+307,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,gemma3_4b,42
+308,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama_3_1_8b,llama4_16x17b,42
+309,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,mixtral_8x22b,qwen3_32b,42
+310,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama_3_1_8b,mistral_7b,42
+311,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama4_16x17b,qwen3_32b,42
+312,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,gemma2_9b,llama_3_1_8b,42
+313,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama4_16x17b,mixtral_8x22b,42
+314,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,llama_3_1_8b,qwen3_32b,42
+315,7,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15233481,mistral_7b,mixtral_8x22b,42
+316,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama_3_1_8b,mistral_7b,42
+317,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma2_9b,gpt-4o-mini,42
+318,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,llama_3_1_8b,42
+319,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,falcon3_10b,mistral_7b,42
+320,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gpt-4o-mini,mistral_7b,42
+321,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma2_9b,gemma3_4b,42
+322,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,qwen3_32b,qwen3_8b,42
+323,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma2_9b,qwen3_32b,42
+324,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,qwen3_8b,42
+325,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,falcon3_10b,qwen3_32b,42
+326,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gpt-4o-mini,llama_3_1_8b,42
+327,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,mistral_7b,42
+328,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma2_9b,mistral_7b,42
+329,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama_3_1_8b,qwen3_32b,42
+330,8,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,falcon3_10b,gpt-4o-mini,42
+331,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,mistral_7b,mixtral_8x22b,42
+332,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gpt-4o-mini,qwen3_8b,42
+333,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama_3_1_8b,mistral_7b,42
+334,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama4_16x17b,qwen3_8b,42
+335,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,mixtral_8x22b,qwen3_8b,42
+336,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama4_16x17b,mistral_7b,42
+337,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,gpt-4o-mini,42
+338,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama_3_1_8b,llama4_16x17b,42
+339,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,qwen3_32b,42
+340,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gpt-4o-mini,llama_3_1_8b,42
+341,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma2_9b,gemma3_4b,42
+342,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,mixtral_8x22b,42
+343,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gpt-4o-mini,qwen3_32b,42
+344,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma2_9b,llama4_16x17b,42
+345,8,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,mixtral_8x22b,qwen3_32b,42
+346,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,llama4_16x17b,42
+347,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,llama_3_1_8b,42
+348,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama4_16x17b,qwen3_8b,42
+349,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama4_16x17b,mistral_7b,42
+350,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama_3_1_8b,mixtral_8x22b,42
+351,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama_3_1_8b,mistral_7b,42
+352,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama4_16x17b,mixtral_8x22b,42
+353,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,mixtral_8x22b,42
+354,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama_3_1_8b,llama4_16x17b,42
+355,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,qwen3_8b,42
+356,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,llama_3_1_8b,qwen3_8b,42
+357,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,mixtral_8x22b,qwen3_8b,42
+358,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,mistral_7b,mixtral_8x22b,42
+359,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,mistral_7b,qwen3_8b,42
+360,8,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/14622995,gemma3_4b,mistral_7b,42
+361,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,qwen3_32b,42
+362,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama4_16x17b,qwen3_8b,42
+363,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,llama4_16x17b,42
+364,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,llama_3_1_8b,42
+365,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,qwen3_32b,42
+366,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,gemma2_9b,42
+367,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,qwen3_8b,42
+368,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,gemma3_4b,42
+369,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,llama_3_1_8b,42
+370,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,mistral_7b,42
+371,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,qwen3_32b,qwen3_8b,42
+372,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gpt-4o-mini,llama_3_1_8b,42
+373,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,mistral_7b,42
+374,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,mixtral_8x22b,42
+375,9,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,mistral_7b,qwen3_32b,42
+376,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama4_16x17b,mistral_7b,42
+377,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gpt-4o-mini,mistral_7b,42
+378,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama_3_1_8b,mistral_7b,42
+379,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama4_16x17b,qwen3_8b,42
+380,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gpt-4o-mini,llama_3_1_8b,42
+381,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,llama_3_1_8b,42
+382,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,qwen3_8b,42
+383,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,gpt-4o-mini,42
+384,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,gpt-4o-mini,42
+385,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama_3_1_8b,qwen3_32b,42
+386,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,qwen3_8b,42
+387,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma2_9b,qwen3_32b,42
+388,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama_3_1_8b,llama4_16x17b,42
+389,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gpt-4o-mini,qwen3_32b,42
+390,9,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma2_9b,mixtral_8x22b,42
+391,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,mixtral_8x22b,qwen3_8b,42
+392,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma2_9b,mistral_7b,42
+393,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gpt-4o-mini,mistral_7b,42
+394,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gpt-4o-mini,llama4_16x17b,42
+395,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,gpt-4o-mini,42
+396,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama4_16x17b,qwen3_8b,42
+397,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,qwen3_32b,qwen3_8b,42
+398,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama_3_1_8b,qwen3_32b,42
+399,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,llama4_16x17b,qwen3_32b,42
+400,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,mixtral_8x22b,42
+401,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gpt-4o-mini,qwen3_8b,42
+402,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma2_9b,qwen3_32b,42
+403,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma3_4b,mixtral_8x22b,42
+404,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,falcon3_10b,llama4_16x17b,42
+405,9,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/15660878,gemma2_9b,mixtral_8x22b,42
+406,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,mixtral_8x22b,qwen3_8b,42
+407,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma2_9b,llama4_16x17b,42
+408,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma2_9b,qwen3_32b,42
+409,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama_3_1_8b,mistral_7b,42
+410,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama_3_1_8b,qwen3_8b,42
+411,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gpt-4o-mini,qwen3_8b,42
+412,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,gemma2_9b,42
+413,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma3_4b,llama_3_1_8b,42
+414,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama4_16x17b,qwen3_8b,42
+415,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,mixtral_8x22b,qwen3_32b,42
+416,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma3_4b,mistral_7b,42
+417,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,llama_3_1_8b,42
+418,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gpt-4o-mini,llama_3_1_8b,42
+419,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,gemma3_4b,42
+420,10,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama4_16x17b,mixtral_8x22b,42
+421,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,gemma2_9b,42
+422,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gpt-4o-mini,llama4_16x17b,42
+423,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gpt-4o-mini,mistral_7b,42
+424,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,mixtral_8x22b,qwen3_8b,42
+425,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,llama_3_1_8b,42
+426,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama4_16x17b,qwen3_8b,42
+427,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,gemma3_4b,42
+428,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma3_4b,mixtral_8x22b,42
+429,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gpt-4o-mini,qwen3_8b,42
+430,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,llama4_16x17b,42
+431,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma2_9b,gemma3_4b,42
+432,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gpt-4o-mini,mixtral_8x22b,42
+433,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,mistral_7b,42
+434,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,mixtral_8x22b,qwen3_32b,42
+435,10,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,mistral_7b,qwen3_32b,42
+436,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma3_4b,mixtral_8x22b,42
+437,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama4_16x17b,qwen3_32b,42
+438,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama_3_1_8b,llama4_16x17b,42
+439,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,gemma2_9b,42
+440,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma2_9b,gpt-4o-mini,42
+441,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,mistral_7b,42
+442,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama4_16x17b,mistral_7b,42
+443,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gemma2_9b,llama4_16x17b,42
+444,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,mistral_7b,qwen3_32b,42
+445,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,gpt-4o-mini,llama_3_1_8b,42
+446,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama_3_1_8b,qwen3_32b,42
+447,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,llama_3_1_8b,mistral_7b,42
+448,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,qwen3_8b,42
+449,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,falcon3_10b,gemma3_4b,42
+450,10,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/16051751,mistral_7b,qwen3_8b,42
+451,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,llama4_16x17b,42
+452,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gpt-4o-mini,qwen3_8b,42
+453,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma2_9b,mixtral_8x22b,42
+454,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma3_4b,mixtral_8x22b,42
+455,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma3_4b,llama_3_1_8b,42
+456,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma3_4b,mistral_7b,42
+457,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,llama_3_1_8b,42
+458,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gpt-4o-mini,llama4_16x17b,42
+459,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma3_4b,llama4_16x17b,42
+460,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,mistral_7b,qwen3_8b,42
+461,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,qwen3_32b,qwen3_8b,42
+462,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,mixtral_8x22b,42
+463,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,gemma3_4b,42
+464,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,mistral_7b,qwen3_32b,42
+465,11,Adjudicación,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,llama4_16x17b,mixtral_8x22b,42
+466,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,llama_3_1_8b,qwen3_32b,42
+467,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma2_9b,qwen3_8b,42
+468,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma2_9b,mistral_7b,42
+469,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma3_4b,qwen3_8b,42
+470,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,gemma3_4b,42
+471,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,mistral_7b,mixtral_8x22b,42
+472,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,mixtral_8x22b,42
+473,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,llama4_16x17b,42
+474,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,llama4_16x17b,mistral_7b,42
+475,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,gemma2_9b,42
+476,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,qwen3_32b,42
+477,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma2_9b,mixtral_8x22b,42
+478,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,llama_3_1_8b,mixtral_8x22b,42
+479,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,llama4_16x17b,qwen3_8b,42
+480,11,Solvencia,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma2_9b,qwen3_32b,42
+481,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,mistral_7b,mixtral_8x22b,42
+482,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma2_9b,mixtral_8x22b,42
+483,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gpt-4o-mini,mistral_7b,42
+484,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gpt-4o-mini,llama_3_1_8b,42
+485,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma3_4b,mistral_7b,42
+486,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,llama_3_1_8b,42
+487,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,llama4_16x17b,42
+488,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma2_9b,llama_3_1_8b,42
+489,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gpt-4o-mini,mixtral_8x22b,42
+490,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma2_9b,mistral_7b,42
+491,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,llama_3_1_8b,mistral_7b,42
+492,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gemma3_4b,gpt-4o-mini,42
+493,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,falcon3_10b,mixtral_8x22b,42
+494,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,gpt-4o-mini,llama4_16x17b,42
+495,11,Condiciones especiales,https://contrataciondelestado.es/sindicacion/licitacionesPerfilContratante/13439070,llama4_16x17b,mixtral_8x22b,42
+496,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gpt-4o-mini,mixtral_8x22b,42
+497,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma2_9b,llama4_16x17b,42
+498,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mistral_7b,qwen3_8b,42
+499,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma2_9b,qwen3_32b,42
+500,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,llama4_16x17b,qwen3_32b,42
+501,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mistral_7b,qwen3_32b,42
+502,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,llama4_16x17b,42
+503,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gpt-4o-mini,qwen3_32b,42
+504,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,mistral_7b,42
+505,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,gpt-4o-mini,42
+506,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,llama_3_1_8b,mixtral_8x22b,42
+507,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,qwen3_8b,42
+508,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma2_9b,gpt-4o-mini,42
+509,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,qwen3_32b,qwen3_8b,42
+510,12,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,llama4_16x17b,mixtral_8x22b,42
+511,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma2_9b,mixtral_8x22b,42
+512,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,falcon3_10b,qwen3_8b,42
+513,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma2_9b,qwen3_8b,42
+514,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,llama_3_1_8b,42
+515,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,mistral_7b,42
+516,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,falcon3_10b,qwen3_32b,42
+517,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma2_9b,llama_3_1_8b,42
+518,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,qwen3_8b,42
+519,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,mixtral_8x22b,42
+520,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma3_4b,llama4_16x17b,42
+521,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,llama_3_1_8b,mistral_7b,42
+522,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mixtral_8x22b,qwen3_8b,42
+523,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,falcon3_10b,mixtral_8x22b,42
+524,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mistral_7b,qwen3_32b,42
+525,12,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mixtral_8x22b,qwen3_32b,42
+526,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gpt-4o-mini,mistral_7b,42
+527,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mistral_7b,qwen3_8b,42
+528,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mistral_7b,qwen3_32b,42
+529,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gpt-4o-mini,llama4_16x17b,42
+530,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,falcon3_10b,gemma3_4b,42
+531,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,falcon3_10b,llama_3_1_8b,42
+532,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mistral_7b,mixtral_8x22b,42
+533,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,llama4_16x17b,qwen3_32b,42
+534,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,mixtral_8x22b,qwen3_8b,42
+535,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma2_9b,qwen3_8b,42
+536,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,llama_3_1_8b,qwen3_32b,42
+537,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,llama4_16x17b,qwen3_8b,42
+538,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,gemma2_9b,llama4_16x17b,42
+539,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,falcon3_10b,gpt-4o-mini,42
+540,12,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865231,falcon3_10b,llama4_16x17b,42
+541,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mixtral_8x22b,qwen3_8b,42
+542,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma3_4b,mixtral_8x22b,42
+543,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,llama4_16x17b,42
+544,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,gemma3_4b,42
+545,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mixtral_8x22b,qwen3_32b,42
+546,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mistral_7b,mixtral_8x22b,42
+547,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,llama_3_1_8b,42
+548,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,mixtral_8x22b,42
+549,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,qwen3_32b,qwen3_8b,42
+550,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,qwen3_8b,42
+551,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma3_4b,llama4_16x17b,42
+552,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,llama4_16x17b,42
+553,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mistral_7b,qwen3_32b,42
+554,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma3_4b,llama_3_1_8b,42
+555,13,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,llama4_16x17b,mixtral_8x22b,42
+556,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,llama_3_1_8b,mistral_7b,42
+557,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mistral_7b,qwen3_32b,42
+558,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,qwen3_8b,42
+559,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mistral_7b,qwen3_8b,42
+560,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mixtral_8x22b,qwen3_8b,42
+561,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,llama4_16x17b,mistral_7b,42
+562,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma3_4b,qwen3_8b,42
+563,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,qwen3_32b,42
+564,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,mistral_7b,42
+565,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,llama4_16x17b,qwen3_8b,42
+566,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gpt-4o-mini,llama_3_1_8b,42
+567,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,llama4_16x17b,mixtral_8x22b,42
+568,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,qwen3_8b,42
+569,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mistral_7b,mixtral_8x22b,42
+570,13,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,qwen3_32b,qwen3_8b,42
+571,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,llama4_16x17b,42
+572,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,gpt-4o-mini,42
+573,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,llama4_16x17b,mistral_7b,42
+574,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mixtral_8x22b,qwen3_8b,42
+575,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,mixtral_8x22b,42
+576,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,llama_3_1_8b,qwen3_32b,42
+577,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,mistral_7b,qwen3_8b,42
+578,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gpt-4o-mini,qwen3_8b,42
+579,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,llama4_16x17b,42
+580,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,gemma3_4b,42
+581,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma2_9b,mixtral_8x22b,42
+582,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,qwen3_8b,42
+583,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gpt-4o-mini,llama4_16x17b,42
+584,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,falcon3_10b,gemma3_4b,42
+585,13,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15865123,gemma3_4b,qwen3_32b,42
+586,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma2_9b,gpt-4o-mini,42
+587,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama4_16x17b,qwen3_8b,42
+588,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma3_4b,mistral_7b,42
+589,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma3_4b,gpt-4o-mini,42
+590,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,qwen3_32b,42
+591,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,llama_3_1_8b,42
+592,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,qwen3_8b,42
+593,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama4_16x17b,qwen3_32b,42
+594,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama_3_1_8b,qwen3_8b,42
+595,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama_3_1_8b,qwen3_32b,42
+596,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,mistral_7b,qwen3_32b,42
+597,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama_3_1_8b,mistral_7b,42
+598,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,llama4_16x17b,42
+599,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,qwen3_32b,qwen3_8b,42
+600,14,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma3_4b,llama4_16x17b,42
+601,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,falcon3_10b,llama_3_1_8b,42
+602,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,qwen3_32b,42
+603,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,mistral_7b,mixtral_8x22b,42
+604,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma3_4b,llama_3_1_8b,42
+605,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma2_9b,qwen3_32b,42
+606,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama4_16x17b,qwen3_32b,42
+607,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,mixtral_8x22b,42
+608,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,falcon3_10b,gemma2_9b,42
+609,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama4_16x17b,mistral_7b,42
+610,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,falcon3_10b,qwen3_32b,42
+611,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,mistral_7b,42
+612,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma2_9b,qwen3_8b,42
+613,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma3_4b,gpt-4o-mini,42
+614,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama_3_1_8b,qwen3_8b,42
+615,14,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma2_9b,gpt-4o-mini,42
+616,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama4_16x17b,qwen3_32b,42
+617,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,falcon3_10b,gemma2_9b,42
+618,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma2_9b,gemma3_4b,42
+619,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma3_4b,gpt-4o-mini,42
+620,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,llama_3_1_8b,mixtral_8x22b,42
+621,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma3_4b,mixtral_8x22b,42
+622,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,llama4_16x17b,42
+623,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,falcon3_10b,mistral_7b,42
+624,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,mixtral_8x22b,42
+625,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma2_9b,mistral_7b,42
+626,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,llama_3_1_8b,42
+627,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gemma3_4b,llama4_16x17b,42
+628,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,qwen3_32b,qwen3_8b,42
+629,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,mistral_7b,mixtral_8x22b,42
+630,14,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15541939,gpt-4o-mini,mistral_7b,42
+631,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,qwen3_32b,42
+632,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gpt-4o-mini,llama_3_1_8b,42
+633,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,llama4_16x17b,42
+634,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,falcon3_10b,llama4_16x17b,42
+635,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama_3_1_8b,qwen3_8b,42
+636,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,falcon3_10b,mixtral_8x22b,42
+637,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama_3_1_8b,qwen3_32b,42
+638,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama4_16x17b,mixtral_8x22b,42
+639,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,mixtral_8x22b,42
+640,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gpt-4o-mini,llama4_16x17b,42
+641,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma3_4b,qwen3_32b,42
+642,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma3_4b,llama4_16x17b,42
+643,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama4_16x17b,qwen3_32b,42
+644,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,mistral_7b,qwen3_32b,42
+645,15,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,qwen3_32b,qwen3_8b,42
+646,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,falcon3_10b,qwen3_8b,42
+647,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,mixtral_8x22b,42
+648,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama4_16x17b,mistral_7b,42
+649,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gpt-4o-mini,llama4_16x17b,42
+650,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,llama_3_1_8b,42
+651,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma3_4b,qwen3_8b,42
+652,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,falcon3_10b,llama_3_1_8b,42
+653,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama_3_1_8b,llama4_16x17b,42
+654,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama_3_1_8b,qwen3_32b,42
+655,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,mixtral_8x22b,qwen3_32b,42
+656,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gpt-4o-mini,mistral_7b,42
+657,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,gpt-4o-mini,42
+658,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,gemma3_4b,42
+659,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,falcon3_10b,gpt-4o-mini,42
+660,15,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,mixtral_8x22b,qwen3_8b,42
+661,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,mixtral_8x22b,42
+662,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama_3_1_8b,llama4_16x17b,42
+663,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama_3_1_8b,mistral_7b,42
+664,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma3_4b,mixtral_8x22b,42
+665,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gpt-4o-mini,mixtral_8x22b,42
+666,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,llama4_16x17b,qwen3_8b,42
+667,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,qwen3_32b,qwen3_8b,42
+668,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,qwen3_32b,42
+669,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gpt-4o-mini,llama4_16x17b,42
+670,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,falcon3_10b,llama4_16x17b,42
+671,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,falcon3_10b,gpt-4o-mini,42
+672,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma3_4b,qwen3_32b,42
+673,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gpt-4o-mini,mistral_7b,42
+674,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,gemma2_9b,gpt-4o-mini,42
+675,15,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14577802,falcon3_10b,gemma2_9b,42
+676,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,mixtral_8x22b,qwen3_32b,42
+677,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,llama4_16x17b,42
+678,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,falcon3_10b,qwen3_8b,42
+679,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,mistral_7b,42
+680,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama4_16x17b,qwen3_32b,42
+681,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,mixtral_8x22b,42
+682,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,llama_3_1_8b,42
+683,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,mistral_7b,42
+684,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gpt-4o-mini,llama4_16x17b,42
+685,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama4_16x17b,qwen3_8b,42
+686,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama_3_1_8b,qwen3_8b,42
+687,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,llama4_16x17b,42
+688,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama_3_1_8b,qwen3_32b,42
+689,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,mixtral_8x22b,42
+690,16,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama_3_1_8b,llama4_16x17b,42
+691,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,mistral_7b,42
+692,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,qwen3_32b,42
+693,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama_3_1_8b,mistral_7b,42
+694,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama4_16x17b,qwen3_32b,42
+695,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,qwen3_8b,42
+696,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,mixtral_8x22b,qwen3_32b,42
+697,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama_3_1_8b,mixtral_8x22b,42
+698,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,mixtral_8x22b,42
+699,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,gpt-4o-mini,42
+700,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,falcon3_10b,llama4_16x17b,42
+701,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gpt-4o-mini,mixtral_8x22b,42
+702,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,gpt-4o-mini,42
+703,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gpt-4o-mini,llama4_16x17b,42
+704,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,falcon3_10b,mistral_7b,42
+705,16,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,falcon3_10b,qwen3_32b,42
+706,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gpt-4o-mini,qwen3_8b,42
+707,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,falcon3_10b,qwen3_8b,42
+708,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,mixtral_8x22b,42
+709,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,mistral_7b,42
+710,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama_3_1_8b,llama4_16x17b,42
+711,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama4_16x17b,mistral_7b,42
+712,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,falcon3_10b,llama4_16x17b,42
+713,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,llama_3_1_8b,42
+714,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama_3_1_8b,qwen3_8b,42
+715,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma2_9b,qwen3_8b,42
+716,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,falcon3_10b,gemma2_9b,42
+717,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,mistral_7b,qwen3_8b,42
+718,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,mistral_7b,mixtral_8x22b,42
+719,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,gemma3_4b,mistral_7b,42
+720,16,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15427027,llama4_16x17b,qwen3_8b,42
+721,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,llama_3_1_8b,qwen3_8b,42
+722,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,gemma3_4b,42
+723,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,llama_3_1_8b,42
+724,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,llama_3_1_8b,mistral_7b,42
+725,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,llama4_16x17b,42
+726,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,gemma2_9b,42
+727,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma3_4b,mistral_7b,42
+728,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,llama4_16x17b,mixtral_8x22b,42
+729,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gpt-4o-mini,llama_3_1_8b,42
+730,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,mixtral_8x22b,42
+731,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,mixtral_8x22b,qwen3_8b,42
+732,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,qwen3_32b,42
+733,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,qwen3_8b,42
+734,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,mistral_7b,42
+735,17,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma3_4b,qwen3_32b,42
+736,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,mixtral_8x22b,qwen3_32b,42
+737,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,mixtral_8x22b,42
+738,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma3_4b,llama4_16x17b,42
+739,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gpt-4o-mini,llama_3_1_8b,42
+740,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,mixtral_8x22b,qwen3_8b,42
+741,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gpt-4o-mini,qwen3_8b,42
+742,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,qwen3_32b,42
+743,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,mistral_7b,mixtral_8x22b,42
+744,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,qwen3_8b,42
+745,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,llama_3_1_8b,qwen3_8b,42
+746,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,mistral_7b,qwen3_32b,42
+747,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma3_4b,qwen3_32b,42
+748,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,gpt-4o-mini,42
+749,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,llama4_16x17b,mistral_7b,42
+750,17,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,llama_3_1_8b,mistral_7b,42
+751,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,gemma3_4b,42
+752,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,gpt-4o-mini,42
+753,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,gpt-4o-mini,42
+754,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,llama4_16x17b,qwen3_32b,42
+755,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,mistral_7b,qwen3_8b,42
+756,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,mixtral_8x22b,qwen3_8b,42
+757,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,llama_3_1_8b,qwen3_32b,42
+758,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma3_4b,mistral_7b,42
+759,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma3_4b,mixtral_8x22b,42
+760,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,llama_3_1_8b,42
+761,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,qwen3_32b,qwen3_8b,42
+762,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,falcon3_10b,qwen3_8b,42
+763,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma3_4b,gpt-4o-mini,42
+764,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,gemma3_4b,42
+765,17,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/15314304,gemma2_9b,mistral_7b,42
+766,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,gemma2_9b,42
+767,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,mistral_7b,qwen3_32b,42
+768,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,qwen3_32b,42
+769,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,llama4_16x17b,42
+770,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,llama_3_1_8b,42
+771,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma3_4b,mixtral_8x22b,42
+772,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,mistral_7b,42
+773,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,mistral_7b,mixtral_8x22b,42
+774,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama_3_1_8b,mixtral_8x22b,42
+775,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,gemma3_4b,42
+776,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,mixtral_8x22b,42
+777,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,qwen3_32b,42
+778,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,mixtral_8x22b,qwen3_8b,42
+779,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama4_16x17b,mistral_7b,42
+780,18,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,gpt-4o-mini,42
+781,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma3_4b,llama4_16x17b,42
+782,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,gemma3_4b,42
+783,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama4_16x17b,qwen3_8b,42
+784,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gpt-4o-mini,mistral_7b,42
+785,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,qwen3_32b,42
+786,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,llama4_16x17b,42
+787,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama4_16x17b,mixtral_8x22b,42
+788,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,mixtral_8x22b,qwen3_32b,42
+789,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma3_4b,mistral_7b,42
+790,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gpt-4o-mini,mixtral_8x22b,42
+791,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,llama_3_1_8b,42
+792,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,mixtral_8x22b,42
+793,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,gemma3_4b,42
+794,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama_3_1_8b,mixtral_8x22b,42
+795,18,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma3_4b,qwen3_32b,42
+796,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma3_4b,mixtral_8x22b,42
+797,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,qwen3_8b,42
+798,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma3_4b,qwen3_8b,42
+799,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,llama4_16x17b,42
+800,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,mistral_7b,mixtral_8x22b,42
+801,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gpt-4o-mini,qwen3_32b,42
+802,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama4_16x17b,mistral_7b,42
+803,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,gemma2_9b,42
+804,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama4_16x17b,mixtral_8x22b,42
+805,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,gemma2_9b,llama4_16x17b,42
+806,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,llama_3_1_8b,42
+807,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,falcon3_10b,qwen3_8b,42
+808,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama4_16x17b,qwen3_8b,42
+809,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,llama4_16x17b,qwen3_32b,42
+810,18,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14558494,mixtral_8x22b,qwen3_32b,42
+811,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma3_4b,llama4_16x17b,42
+812,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,gpt-4o-mini,42
+813,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma3_4b,qwen3_8b,42
+814,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama_3_1_8b,llama4_16x17b,42
+815,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,mistral_7b,42
+816,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama_3_1_8b,mistral_7b,42
+817,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,mistral_7b,qwen3_32b,42
+818,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma2_9b,mixtral_8x22b,42
+819,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gpt-4o-mini,mixtral_8x22b,42
+820,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,llama4_16x17b,42
+821,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,mixtral_8x22b,qwen3_32b,42
+822,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,qwen3_32b,qwen3_8b,42
+823,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma2_9b,mistral_7b,42
+824,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama_3_1_8b,qwen3_32b,42
+825,19,Adjudicación,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama_3_1_8b,qwen3_8b,42
+826,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama_3_1_8b,mixtral_8x22b,42
+827,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gpt-4o-mini,mistral_7b,42
+828,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gpt-4o-mini,llama4_16x17b,42
+829,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama4_16x17b,qwen3_32b,42
+830,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gpt-4o-mini,qwen3_8b,42
+831,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma2_9b,llama4_16x17b,42
+832,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gpt-4o-mini,llama_3_1_8b,42
+833,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma2_9b,llama_3_1_8b,42
+834,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,mixtral_8x22b,42
+835,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma3_4b,mixtral_8x22b,42
+836,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gpt-4o-mini,qwen3_32b,42
+837,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama4_16x17b,qwen3_8b,42
+838,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma2_9b,gpt-4o-mini,42
+839,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,mistral_7b,qwen3_32b,42
+840,19,Solvencia,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,mistral_7b,42
+841,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama_3_1_8b,qwen3_8b,42
+842,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,llama4_16x17b,42
+843,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,mistral_7b,qwen3_8b,42
+844,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma3_4b,qwen3_8b,42
+845,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama4_16x17b,mixtral_8x22b,42
+846,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,qwen3_32b,42
+847,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma3_4b,mixtral_8x22b,42
+848,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gpt-4o-mini,mixtral_8x22b,42
+849,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma3_4b,gpt-4o-mini,42
+850,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma2_9b,mistral_7b,42
+851,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma3_4b,mistral_7b,42
+852,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,gemma2_9b,42
+853,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,falcon3_10b,llama_3_1_8b,42
+854,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,gemma3_4b,llama4_16x17b,42
+855,19,Condiciones especiales,https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/14984863,llama_3_1_8b,mixtral_8x22b,42

@@ -38,3 +38,5 @@ public/
 frontend/.env
 experiments/objective_extractor/potato/tasks/phase1/annotation_output
 experiments/objective_extractor/plots
+# PONTE paper material
+!ponte_experiments/data/

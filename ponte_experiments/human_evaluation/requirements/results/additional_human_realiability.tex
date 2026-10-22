@@ -1,0 +1,23 @@
+\begin{table}[!ht]
+\small
+\centering
+\begin{tabular}{llccc}
+\toprule
+\textbf{Aspect} & \textbf{Setting} & \textbf{N} & \textbf{Agreement (\%)} & \textbf{Statistic} \\
+\midrule
+\multirow{4}{*}{\shortstack[l]{Label\\agreement}} & Overall & 855 & 58.9 & $\kappa = 0.238$ \\
+ & Award criteria & 285 & 55.8 & $\kappa = 0.168$ \\
+ & Solvency criteria & 285 & 64.2 & $\kappa = 0.274$ \\
+ & Special conditions & 285 & 56.8 & $\kappa = 0.259$ \\
+\midrule
+\multirow{2}{*}{\shortstack[l]{Model\\selection}} & Top-1 winner & -- & 33.3 & Exact match \\
+ & Pairwise winner & 702 & 68.7 & \% same winner \\
+\midrule
+\multirow{3}{*}{\shortstack[l]{Ranking\\agreement}} & Award criteria & -- & -- & $\tau = 0.422$ \\
+ & Solvency criteria & -- & -- & $\tau = 0.778^{***}$ \\
+ & Special conditions & -- & -- & $\tau = 0.733^{**}$ \\
+\bottomrule
+\end{tabular}
+\caption{\add{Human evaluation reliability on requirements extraction ($^{*}p<0.05$, $^{**}p<0.01$, $^{***}p<0.001$). Rankings are computed from points per comparison.}}
+\label{tab:human_reliability_updated}
+\end{table}

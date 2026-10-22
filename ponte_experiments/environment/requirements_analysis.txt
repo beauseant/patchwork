@@ -1,0 +1,14 @@
+# Environment used for the analysis scripts (tables, figures, statistics). Versions tested:
+# Python 3.13, pandas 3.0.5, numpy 2.5.3, scipy 1.18.1, scikit-learn 1.9.1, openpyxl 3.1.5, matplotlib 3.11.2, pyarrow 25.0.1
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.3
+openpyxl>=3.1
+matplotlib>=3.8
+pyarrow>=14
+# only for the scripts that compute automatic metrics (metrics_vs_references.py, req_metrics.py, ablation_metrics.py)
+rouge_score==0.1.2
+bert_score>=0.3.12
+torch
+transformers

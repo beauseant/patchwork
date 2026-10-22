@@ -1,0 +1,27 @@
+\begin{table}[!ht]
+\small
+\centering
+\begin{tabular}{llc}
+\toprule
+\textbf{Metric} & \textbf{Task} & \textbf{Kendall's $\tau_b$} \\
+\midrule
+ROUGE-L F1 & Award criteria & $+0.270$ \\
+ & Solvency criteria & $+0.556^{*}$ \\
+ & Special conditions & $+0.289$ \\
+\midrule
+BERTScore F1 & Award criteria & $+0.315$ \\
+ & Solvency criteria & $+0.378$ \\
+ & Special conditions & $+0.156$ \\
+\midrule
+Token F1 & Award criteria & $+0.225$ \\
+ & Solvency criteria & $+0.244$ \\
+ & Special conditions & $+0.378$ \\
+\midrule
+Length (words) & Award criteria & $+0.270$ \\
+ & Solvency criteria & $+0.378$ \\
+ & Special conditions & $+0.289$ \\
+\bottomrule
+\end{tabular}
+\caption{\add{Alignment between automatic metrics and human rankings on requirements extraction: Kendall's $\tau_b$ between pooled human points per comparison and the per-model median metric ($n=10$ models; $^{*}p<0.05$, $^{**}p<0.01$, $^{***}p<0.001$, two-sided).}}
+\label{tab:human_vs_automatic_updated}
+\end{table}

@@ -1,0 +1,25 @@
+metric,category,variant,n_records,tau,p
+ROUGE-L F1,Award criteria,all_ten_nonempty,844,0.26967994498529685,0.2811980995641792
+ROUGE-L F1,Award criteria,all_records_empty0,1000,0.35957325998039574,0.15076277502664528
+BERTScore F1,Award criteria,all_ten_nonempty,844,0.3146266024828463,0.2086677876982641
+BERTScore F1,Award criteria,all_records_empty0,1000,0.3146266024828463,0.2086677876982641
+Token F1,Award criteria,all_ten_nonempty,844,0.22473328748774735,0.36917141633269157
+Token F1,Award criteria,all_records_empty0,1000,0.22473328748774735,0.36917141633269157
+Length (words),Award criteria,all_ten_nonempty,844,0.26967994498529685,0.2811980995641792
+Length (words),Award criteria,all_records_empty0,1000,0.17978662999019787,0.47249761400068846
+ROUGE-L F1,Solvency criteria,all_ten_nonempty,783,0.5555555555555555,0.02860945767195767
+ROUGE-L F1,Solvency criteria,all_records_empty0,1000,0.6,0.016666115520282188
+BERTScore F1,Solvency criteria,all_ten_nonempty,783,0.37777777777777777,0.1557418430335097
+BERTScore F1,Solvency criteria,all_records_empty0,1000,0.4222222222222222,0.10831349206349207
+Token F1,Solvency criteria,all_ten_nonempty,783,0.24444444444444444,0.38071979717813054
+Token F1,Solvency criteria,all_records_empty0,1000,0.3333333333333333,0.21637345679012346
+Length (words),Solvency criteria,all_ten_nonempty,783,0.37777777777777777,0.1557418430335097
+Length (words),Solvency criteria,all_records_empty0,1000,0.37777777777777777,0.1557418430335097
+ROUGE-L F1,Special conditions,all_ten_nonempty,569,0.28888888888888886,0.2912483465608466
+ROUGE-L F1,Special conditions,all_records_empty0,1000,0.3333333333333333,0.21637345679012346
+BERTScore F1,Special conditions,all_ten_nonempty,569,0.15555555555555553,0.6006536596119929
+BERTScore F1,Special conditions,all_records_empty0,1000,0.4222222222222222,0.10831349206349207
+Token F1,Special conditions,all_ten_nonempty,569,0.37777777777777777,0.1557418430335097
+Token F1,Special conditions,all_records_empty0,1000,0.24444444444444444,0.38071979717813054
+Length (words),Special conditions,all_ten_nonempty,569,0.28888888888888886,0.2912483465608466
+Length (words),Special conditions,all_records_empty0,1000,0.37777777777777777,0.1557418430335097
