@@ -167,6 +167,11 @@ class Inferencer(object):
         self._logger.info(
             f'-- -- Inference performed on the provided texts: {infer_thetas}')
 
+        # Mallet returns topics in the original training order, but the
+        # model (labels, indexed doc-topic weights) may have been reordered
+        # afterwards (TMmodel._sort_topics); apply the same reordering
+        infer_thetas = self._apply_topic_edits(model_for_infer_path, infer_thetas)
+
         thetas32_rpr = self.get_final_thetas(
             thetas32=infer_thetas,
             thetas_thr=thetas_thr,
@@ -176,6 +181,29 @@ class Inferencer(object):
             f'-- -- Inference results transform into string representation: {thetas32_rpr}')
 
         return thetas32_rpr
+
+    def _apply_topic_edits(
+        self,
+        model_path: pathlib.Path,
+        thetas: np.ndarray
+    ) -> np.ndarray:
+        """Reorders inferred thetas according to the sort edits ('s i0 i1 ...')
+        stored in TMmodel/edits.txt, so that topic k matches topic k of the
+        stored model."""
+        edits_file = model_path / 'model_data' / 'TMmodel' / 'edits.txt'
+        if not edits_file.is_file():
+            return thetas
+        with edits_file.open('r', encoding='utf8') as fin:
+            edits = [line.split() for line in fin.read().splitlines() if line.strip()]
+        for edit in edits:
+            if edit[0] == 's':
+                idx = [int(el) for el in edit[1:]]
+                thetas = thetas[..., idx]
+            else:
+                self._logger.warning(
+                    f'-- -- Topic edit "{edit[0]}" is not applied to inferred thetas; '
+                    f'they may not match the stored model')
+        return thetas
 
     def get_final_thetas(
         self,
