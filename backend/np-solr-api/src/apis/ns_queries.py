@@ -154,6 +154,8 @@ q14_parser.add_argument(
     'start', help='Specifies an offset (by default, 0) into the responses at which Solr should begin displaying content', required=False)
 q14_parser.add_argument(
     'rows', help='Controls how many rows of responses are displayed at a time (default value: maximum number of docs in the collection)', required=False)
+q14_parser.add_argument(
+    'filter_cpv', help='Optional. Keep only documents whose original (PLACE) CPV codes start with this prefix (e.g. 79)', required=False)
 
 q20_parser = reqparse.RequestParser()
 q20_parser.add_argument(
@@ -182,6 +184,8 @@ q21_parser.add_argument(
     'start', help='Specifies an offset (by default, 0) into the responses at which Solr should begin displaying content', required=False)
 q21_parser.add_argument(
     'rows', help='Controls how many rows of responses are displayed at a time (default value: maximum number of docs in the collection)', required=False)
+q21_parser.add_argument(
+    'filter_cpv', help='Optional. Keep only documents whose original (PLACE) CPV codes start with this prefix (e.g. 79)', required=False)
 
 #### TODO revise
 q22_parser = reqparse.RequestParser()
@@ -234,6 +238,8 @@ q32_parser.add_argument(
     'keyword', help='Keyword to search in the searchable field (default: *)', required=False, default='*')
 q32_parser.add_argument(
     'searchable_field', help='Field to search the keyword in (default: *)', required=False, default='*')
+q32_parser.add_argument(
+    'filter_cpv', help='Optional. Keep only documents whose original (PLACE) CPV codes start with this prefix (e.g. 79)', required=False)
 
 @api.route('/getThetasDocById/')
 class getThetasDocById(Resource):
@@ -449,7 +455,8 @@ class getDocsSimilarToFreeTextTM(Resource):
                              model_name=model_name,
                              text_to_infer=text_to_infer,
                              start=start,
-                             rows=rows)
+                             rows=rows,
+                             filter_cpv=args['filter_cpv'])
         except Exception as e:
             return str(e), 500
 
@@ -502,7 +509,8 @@ class getDocsSimilarToFreeTextEmb(Resource):
                 search_doc=doc,
                 embedding_model="bert",
                 start=start,
-                rows=rows
+                rows=rows,
+                filter_cpv=args['filter_cpv']
             )
         except Exception as e:
             return str(e), 500
@@ -606,7 +614,8 @@ class getDocsByYearAugmented(Resource):
                 start_year=start_year,
                 end_year=end_year,
                 keyword=keyword,
-                searchable_field=searchable_field
+                searchable_field=searchable_field,
+                filter_cpv=args['filter_cpv']
             )
         except Exception as e:
             return str(e), 500

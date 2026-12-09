@@ -1218,12 +1218,25 @@ class NPSolrClient(SolrClient):
 
         return results.docs, sc
 
+    @staticmethod
+    def _cpv_filter_query(filter_cpv: str = None) -> str:
+        """Builds a filter query that keeps only documents whose original
+        (PLACE) CPV codes include one starting with `filter_cpv` (e.g. '79').
+        Returns None if no filter is requested."""
+        if filter_cpv is None or not str(filter_cpv).strip():
+            return None
+        code = str(filter_cpv).strip()
+        if not code.isdigit():
+            raise ValueError(f"filter_cpv must be numeric, got '{code}'")
+        return f"cpv:{code}*"
+
     def do_Q14(self,
         corpus_col: str,
         model_name: str,
         text_to_infer: str,
         start: str,
-        rows: str
+        rows: str,
+        filter_cpv: str = None
     ) -> Union[dict, int]:
         """Executes query Q14.
 
@@ -1288,7 +1301,8 @@ class NPSolrClient(SolrClient):
         distance = "bhattacharyya"
         q14 = self.querier.customize_Q14(
             model_name=model_col, thetas=thetas, distance=distance,
-            start=start, rows=rows)
+            start=start, rows=rows,
+            filter_query=self._cpv_filter_query(filter_cpv))
         params = {k: v for k, v in q14.items() if k != 'q'}
         
         sc, results = self.execute_query(
@@ -1475,6 +1489,7 @@ class NPSolrClient(SolrClient):
         keyword:str = None,
         query_fields:str="raw_text", #"tile objective"
         lang:str = "es",
+        filter_cpv:str = None,
     ) -> Union[dict,int]:
         """
         Executes query Q21.
@@ -1531,7 +1546,8 @@ class NPSolrClient(SolrClient):
             q21 = self.querier.customize_Q21(
                 doc_embeddings=embs,
                 start=start,
-                rows=rows
+                rows=rows,
+                filter_query=self._cpv_filter_query(filter_cpv)
             )
         else:
             q21 = self.querier.customize_Q21_e(
@@ -1767,6 +1783,7 @@ class NPSolrClient(SolrClient):
         end_year: int = None,
         keyword: str = "*",
         searchable_field: str = '*',
+        filter_cpv: str = None,
     ) -> Union[dict, int]:
         """Executes query Q32.
 
@@ -1832,7 +1849,8 @@ class NPSolrClient(SolrClient):
             searchable_field=searchable_field,
             date_field=self.date_field,
             start=start,
-            rows=rows
+            rows=rows,
+            filter_query=self._cpv_filter_query(filter_cpv)
         )
         params = {k: v for k, v in q32.items() if k != 'q'}
         

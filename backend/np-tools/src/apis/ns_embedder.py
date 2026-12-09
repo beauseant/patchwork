@@ -45,7 +45,20 @@ get_embedding_parser.add_argument('lang',
 # ======================================================
 # Create Lemmatizer and Embedder objects
 # ======================================================
-embedder_manager = Embedder(logger=logger)
+# The BERT model used to embed queries must be the same one used to embed the
+# indexed documents, so it is read from the shared config file
+def _default_bert_from_config(config_file: str = "/config/config.cf"):
+    import configparser
+    cf = configparser.ConfigParser()
+    cf.read(config_file)
+    return cf.get("embedder", "default_bert", fallback=None)
+
+_default_bert = _default_bert_from_config()
+if _default_bert:
+    logger.info(f"Using BERT model from config file: {_default_bert}")
+    embedder_manager = Embedder(logger=logger, default_bert=_default_bert)
+else:
+    embedder_manager = Embedder(logger=logger)
 lemmatizer_manager = Lemmatizer(logger=logger)
 
 

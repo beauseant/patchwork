@@ -69,7 +69,7 @@ class Queries(object):
         # ================================================================
         self.Q5 = {
             'q': "{{!vd f=doctpc_{} vector=\"{}\" distance=\"{}\"}}",
-            'fl': "id,generated_objective,link,score",
+            'fl': "id,title,generated_objective,link,score",
             'start': '{}',
             'rows': '{}'
         }
@@ -190,7 +190,7 @@ class Queries(object):
         # ################################################################
         self.Q21 = {
             'q': "{{!knn f=embeddings topK=100}}{}",
-            'fl': "id,generated_objective,link,place_id,score",
+            'fl': "id,title,generated_objective,link,place_id,score",
             'start': '{}',
             'rows': '{}'
         }
@@ -199,7 +199,7 @@ class Queries(object):
         self.Q21_e = {
             'q': "{{!knn f=embeddings topK=100}}{}",
             'fq': '{{!edismax qf={}}} {}',
-            'fl': 'id,generated_objective,link,place_id,score',
+            'fl': 'id,title,generated_objective,link,place_id,score',
             'start': '{}',
             'rows': '{}'
         }
@@ -499,7 +499,8 @@ class Queries(object):
                       thetas: str,
                       distance: str,
                       start: str,
-                      rows: str) -> dict:
+                      rows: str,
+                      filter_query: str = None) -> dict:
         """Customizes query Q14 'getDocsSimilarToFreeText'
 
         Parameters
@@ -527,6 +528,8 @@ class Queries(object):
             'start': self.Q14['start'].format(start),
             'rows': self.Q14['rows'].format(rows),
         }
+        if filter_query:
+            custom_q14['fq'] = filter_query
         return custom_q14
 
     def customize_Q15(self,
@@ -587,7 +590,8 @@ class Queries(object):
         self,
         doc_embeddings: str,
         start: str,
-        rows: str
+        rows: str,
+        filter_query: str = None
     ) -> dict:
         """Customizes query Q21 'getDocsSimilarToFreeTextEmb'
 
@@ -614,6 +618,8 @@ class Queries(object):
             'start': self.Q21['start'].format(start),
             'rows': self.Q21['rows'].format(rows),
         }
+        if filter_query:
+            custom_q21['fq'] = filter_query
         return custom_q21
 
     def customize_Q21_e(
@@ -709,6 +715,7 @@ class Queries(object):
         display_fields: str = 'id,link,title,generated_objective,cpv,cpv_predicted,criterios_adjudicacion,criterios_solvencia,condiciones_especiales',
         start: str = '0',
         rows: str = '10',
+        filter_query: str = None,
     ) -> dict:
         """
         - Search keyword in a given field (use '*' for no keyword filter).
@@ -740,6 +747,17 @@ class Queries(object):
                 s, _ = _year_bounds_utc(end_year)
                 _, e = _year_bounds_utc(end_year)
                 
+        # Group multi-word keywords so that every term is searched in
+        # searchable_field (otherwise only the first term is, and the rest
+        # go to the default field)
+        keyword = keyword.strip() if keyword else '*'
+        if keyword != '*':
+            keyword = f'({keyword})'
+
+        # Always return the relevance score
+        if 'score' not in display_fields.split(','):
+            display_fields = f'{display_fields},score'
+
         # Assemble query
         custom_q32 = {
             'q': self.Q32['q'].format(searchable_field, keyword),
@@ -750,7 +768,12 @@ class Queries(object):
         }
 
         # Only include fq if both years are set; otherwise return all years
+        fqs = []
         if apply_date_filter:
-            custom_q32['fq'] = self.Q32['fq'].format(date_field, s, e)
+            fqs.append(self.Q32['fq'].format(date_field, s, e))
+        if filter_query:
+            fqs.append(filter_query)
+        if fqs:
+            custom_q32['fq'] = ' AND '.join(f'({fq})' for fq in fqs) if len(fqs) > 1 else fqs[0]
 
         return custom_q32

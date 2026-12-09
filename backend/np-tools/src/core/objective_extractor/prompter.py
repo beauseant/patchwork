@@ -85,7 +85,7 @@ class Prompter:
                     load_dotenv(self.config.get("yiyuan", {}).get("path_api_key", ".env"))
                     yiyuan_key = os.getenv("YIYUAN_API_KEY")
                     if yiyuan_key is None:
-                        ollama_host = llm_server or self.config.get("ollama", {}).get(
+                        ollama_host = ollama_host or self.config.get("ollama", {}).get(
                             "host", "http://kumo01.tsc.uc3m.es:11434"
                         )
                         self._logger.info(f"Using ollama host: {ollama_host}")
@@ -100,7 +100,7 @@ class Prompter:
                             f"Using OLLAMA API with host: {ollama_host}"
                         )
                     else:
-                        yiyuan_host = llm_server or self.config.get("yiyuan", {}).get(
+                        yiyuan_host = ollama_host or self.config.get("yiyuan", {}).get(
                             "host", "https://yiyuan.tsc.uc3m.es/api/generate"
                         )
                         self.backend = "yiyuan"
