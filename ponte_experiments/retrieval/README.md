@@ -1,6 +1,6 @@
 # Retrieval evaluation
 
-Top-10 results of 32 candidate queries in the three search modes of the deployed PONTE backend (np-solr-api on Solr 9.1.1).
+Corpus-level evaluation of the three search modes of the deployed PONTE backend (np-solr-api on Solr 9.1.1), Appendix D and Table 13 of the paper: top-10 results of 32 candidate queries, of which 20 are evaluated with relevance judgments.
 
 ## Files
 
@@ -13,8 +13,10 @@ Top-10 results of 32 candidate queries in the three search modes of the deployed
 | `results/topic_labels.csv` | Labels and keywords of the topics of the two CPV 79 topic models (8 and 17 topics). |
 | `export_corpus_topics.py` | Dump of the indexed corpus, used to prepare the queries. For each tender it gives place_id, title, original and inferred CPV, generated objective, and, for CPV 79, the topics with their weights. Writes `corpus_export.parquet` (not included, about 25 MB) and `topic_labels.csv`. |
 | `run_query_batch.py` | Generic version for a CSV of free-text queries (`query_id,text`). It was not used for the results above. |
+| `judgments/A1.xlsx`, `judgments/A2.xlsx` | Relevance judgments of the two annotators: for each query, the top-10 lists of the three modes pooled, deduplicated, and shuffled; grade 2 (relevant), 1 (partially relevant), or 0 (not relevant). The 20 selected queries are split between the two annotators, and four of them were judged by both. |
+| `evaluate_retrieval.py` | Selects the 20 queries by the fixed rule of Appendix D (column `pliegos_titulo_estimados`), checks that they are the judged queries, pools the judgments, and computes P@10, P@10 with grade 2, nDCG@10, and MRR with bootstrap intervals over queries. Writes `results/selected_queries.csv`, `results/per_query_metrics.csv`, and `results/table13_retrieval.csv`. |
 
-To reproduce the results, start the backend (`backend/docker-compose.yml`) and run from the repository root:
+To reproduce Table 13 from the stored results, run `python ponte_experiments/retrieval/evaluate_retrieval.py`. To reproduce the top-10 lists, start the backend (`backend/docker-compose.yml`) and run from the repository root:
 
 ```bash
 python ponte_experiments/retrieval/run_retrieval_eval.py --cpv79_also
