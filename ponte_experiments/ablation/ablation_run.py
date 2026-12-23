@@ -2,7 +2,7 @@
 """
 Ablation of the retrieval step of Objective Extraction (Appendix C of the paper).
 
-Builds, for each of the 39 tenders with reference objectives, the context given to the LLM under
+Builds, for each of the 39 tenders with reference objectives and evidence spans (blocks 1-2), the context given to the LLM under
 each variant of the retrieval step, and calls the LLM on each context. It uses the extractor code at
 commit 0c6a827 (paper version), so it must be run from the root of a checkout of that commit.
 
@@ -33,7 +33,7 @@ Usage (environment of environment/req_oct2025.lock, Ollama server with the model
      --gold1 <repo>/ponte_experiments/data/reference_objectives/block1.xlsx \
      --gold2 <repo>/ponte_experiments/data/reference_objectives/block2.xlsx \
      --out <output folder>                       # extractive task, mistral:7b (Tables 10 and 11)
-  # generative task with qwen3:32b, P and F only, reusing the same contexts (Table 11):
+  # generative task with qwen3:32b, P and F only, reusing the same contexts (Table 12):
   python ... --task generative --model qwen3:32b --variants P F --reuse_contexts <output folder>/contexts.jsonl --tag _gen
   # documents that Ollama truncated silently in variant F were rerun with --variants F --only <ids> --tag _Ffix
 """

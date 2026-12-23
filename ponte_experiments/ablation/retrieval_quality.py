@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """
 Retrieval quality of the context-selection step against the annotated evidence passages (Appendix C.1,
-Table 10 of the paper).
+Table 11 of the paper).
 
 Units: retrieved = chunks of the context (before translation); relevant = annotated evidence spans.
   span retrieved : >= 50% of the span's word trigrams occur in the context (unigrams if the span has < 3 words)
@@ -13,7 +13,7 @@ Two relevance sets: object spans only, and all spans (object, description, justi
 Differences with P: paired bootstrap over tenders (10,000 resamples, seed 42); * = 95% interval excludes zero.
 
 Inputs: ablation/results/contexts.jsonl (ablation_run.py), data/reference_objectives/block{1,2}.xlsx (sheet "spans")
-Outputs: ablation/results/retrieval_per_tender.csv, ablation/results/table10_retrieval.csv
+Outputs: ablation/results/retrieval_per_tender.csv, ablation/results/table11_retrieval.csv
 """
 from pathlib import Path
 import re
@@ -71,7 +71,7 @@ for rel, g in R.groupby("relevance", sort=False):
                 r[m + "_diff"] = f"{dd.mean():+.3f} [{lo:+.3f}, {hi:+.3f}]" + ("*" if lo > 0 or hi < 0 else "")
         r["chunks_mean"] = g[g.variant == v].n_chunks.mean(); r["ctx_chars_median"] = g[g.variant == v].ctx_chars.median()
         out.append(r)
-T = pd.DataFrame(out); T.to_csv(RES / "table10_retrieval.csv", index=False)
+T = pd.DataFrame(out); T.to_csv(RES / "table11_retrieval.csv", index=False)
 pd.set_option("display.width", 250); pd.set_option("display.max_colwidth", 40)
 for rel, g in T.groupby("relevance", sort=False):
     print("\n== relevance:", rel); print(g.drop(columns="relevance").round(3).to_string(index=False))
