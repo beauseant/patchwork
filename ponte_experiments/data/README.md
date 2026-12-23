@@ -11,6 +11,9 @@
   descripcion / justificacion / otro, i.e., object / description / justification / other).
   * `block1.xlsx`: the 19 tenders of the human evaluation.
   * `block2.xlsx`: 20 additional tenders (`data_preparation/build_block2.py`).
+  * `block3.xlsx`: the 11 tenders added to the pairwise evaluation of generated objectives; 10 have a reference
+    objective (column `annotatable`; the remaining tender has no description of the contract object). No
+    evidence passages were marked for this block.
   The sheet `LEEME` contains the instructions given to the annotator (in Spanish).
 * `model_outputs/objective/`: outputs of the Objective Extraction module at commit `0c6a827` for the 1,000
   tenders, one parquet per model (`insiders_outsiders_500_500.parquet_<model>.parquet`), with the extractive

@@ -3,20 +3,23 @@
 Human pairwise evaluation of Objective Extraction (Section 5.1.1.1 and Table 4 of the paper;
 Supplementary Material B, Sections B5 and B7).
 
-Inputs (relative to ponte_experiments/):
-  annotations/objective_extraction/Selected_Comparisons.csv   sampled comparisons (285 per task)
-  annotations/objective_extraction/A1.jsonl, A2.jsonl          Potato exports of the two annotators
+Inputs (relative to ponte_experiments/), read with pairs.load_comparisons():
+  annotations/objective_extraction/Selected_Comparisons.csv, A1.jsonl, A2.jsonl
+      19 tenders, both tasks (285 comparisons per task)
+  annotations/objective_extraction/r2/Selected_Comparisons_r2.csv, A1.xlsx, A2.xlsx
+      11 added tenders, generative task only (165 comparisons)
+  The extractive task is evaluated on 19 tenders and the generative task on 30.
 
 Conventions:
   * labels: "A es mejor" (A is better), "B es mejor" (B is better), "Ambos son malos" (both are inadequate);
   * scoring: 3 points to the preferred output, 0 to the other; 1 point each for "both are inadequate";
     each model is scored by its average points per comparison (ppc);
   * annotator rankings: models sorted by ppc (ties broken by model name); Kendall's tau between positions;
-  * model selection: ppc pooled over both annotators; bootstrap over tenders (10,000 resamples, seed 42).
+  * model selection: ppc pooled over both annotators; bootstrap over the tenders of each task (10,000
+    resamples, seed 42; one random stream, generative task first).
 
 Outputs: printed summary and CSV files in human_evaluation/objective/results/.
 """
-import json
 from pathlib import Path
 
 import numpy as np
@@ -24,42 +27,14 @@ import pandas as pd
 from scipy.stats import binomtest, kendalltau, spearmanr
 from sklearn.metrics import cohen_kappa_score
 
-ROOT = Path(__file__).resolve().parents[2]
-ANN = ROOT / "annotations" / "objective_extraction"
+from pairs import LABELS, SHORT, load_comparisons
+
 OUT = Path(__file__).resolve().parent / "results"
 OUT.mkdir(exist_ok=True)
-
-LABELS = ["A es mejor", "B es mejor", "Ambos son malos"]
 TASKS = ["extractive", "generative"]
-ALIAS = {"falcon": "falcon3-10b-instruct-fp16", "gpt-4o-mini": "gpt-4o-mini-2024-07-18"}
-SHORT = {v: k for k, v in ALIAS.items()}
 B, SEED = 10_000, 42
 
-
-def load_labels(path):
-    """id -> label, from a Potato export (JSON list or JSONL)."""
-    text = Path(path).read_text(encoding="utf-8").strip()
-    try:
-        recs = json.loads(text)
-        recs = recs if isinstance(recs, list) else [recs]
-    except json.JSONDecodeError:
-        recs = [json.loads(l) for l in text.splitlines() if l.strip()]
-    out = {}
-    for r in recs:
-        sel = r.get("label_annotations", {}).get("selected_model", {})
-        lab = next(iter(sel)) if isinstance(sel, dict) and sel else sel if isinstance(sel, str) else None
-        if lab in LABELS:
-            out[str(r.get("id") or r.get("place_id"))] = lab
-    return out
-
-
-d = pd.read_csv(ANN / "Selected_Comparisons.csv")
-d["id"] = d.id.astype(str)
-d["a"] = d.item_a_model.map(lambda m: ALIAS.get(m, m))
-d["b"] = d.item_b_model.map(lambda m: ALIAS.get(m, m))
-d["l1"] = d.id.map(load_labels(ANN / "A1.jsonl"))
-d["l2"] = d.id.map(load_labels(ANN / "A2.jsonl"))
-assert d[["l1", "l2"]].notna().all().all(), "every comparison must be judged by both annotators"
+d = load_comparisons()
 M = sorted(set(d.a) | set(d.b))
 
 
@@ -106,23 +81,41 @@ T4 = pd.DataFrame(rows)
 T4.to_csv(OUT / "table4_reliability.csv", index=False)
 print(T4.round(3).to_string(index=False))
 
+print("\n== The 11 added tenders (generative task)")
+ad = d[d.batch == "added"]
+print(f"kappa = {cohen_kappa_score(ad.l1, ad.l2, labels=LABELS):.3f}; 'both are inadequate': "
+      f"A1 {100 * (ad.l1 == LABELS[2]).mean():.1f}%, A2 {100 * (ad.l2 == LABELS[2]).mean():.1f}%; "
+      f"pooled ppc from {ppc(ad, ['l1', 'l2']).min():.2f} to {ppc(ad, ['l1', 'l2']).max():.2f}")
+
 # ------------------------------------------------------------------ pooled ranking and bootstrap
 print("\n== Pooled points per comparison and bootstrap over tenders (10,000 resamples, seed 42)")
-rng = np.random.default_rng(SEED)
-docs = list(d.place_id.unique())
-rank_rows = []
-for t in ["generative", "extractive"]:  # same order of random draws as the analysis reported in the paper
-    sub = d[d.task_type == t]
-    full = ppc(sub, ["l1", "l2"])
+
+
+def per_tender(sub, docs=None):
+    docs = list(sub.place_id.unique()) if docs is None else docs
     per = {p: points(g, ["l1", "l2"]) for p, g in sub.groupby("place_id")}
-    Pm = np.array([per[p][0][M].values for p in docs]); Nm = np.array([per[p][1][M].values for p in docs])
+    return docs, np.array([per[p][0][M].values for p in docs]), np.array([per[p][1][M].values for p in docs])
+
+
+def bootstrap(Pm, Nm, draw):
     ranks = np.zeros((B, len(M))); top = np.zeros(len(M))
     for b in range(B):
-        idx = rng.integers(0, len(docs), len(docs))
+        idx = draw()
         s, n = Pm[idx].sum(0), Nm[idx].sum(0)
         x = np.where(n > 0, s / np.maximum(n, 1), np.nan)
         top[int(np.nanargmax(x))] += 1
         ranks[b] = pd.Series(x, index=M).rank(ascending=False, method="min").values
+    return top, ranks
+
+
+res, rank_rows = {}, []
+rng = np.random.default_rng(SEED)
+for t in ["generative", "extractive"]:
+    docs, Pm, Nm = per_tender(d[d.task_type == t])
+    res[t] = bootstrap(Pm, Nm, lambda: rng.integers(0, len(docs), len(docs)))
+for t in ["generative", "extractive"]:
+    full = ppc(d[d.task_type == t], ["l1", "l2"])
+    top, ranks = res[t]
     for j, m in enumerate(M):
         rank_rows.append(dict(task=t, model=SHORT.get(m, m), ppc=full[m], top1_pct=100 * top[j] / B,
                               rank_lo=np.percentile(ranks[:, j], 2.5), rank_hi=np.percentile(ranks[:, j], 97.5)))
@@ -137,14 +130,6 @@ for t in TASKS:
     share = 100 * pd.concat([sub.l1, sub.l2]).eq("Ambos son malos").mean()
     s = ppc(sub, ["l1", "l2"])
     print(f"{t:10s}: both inadequate {share:.1f}% of judgments; ppc from {s.min():.2f} to {s.max():.2f}")
-
-print("\n== Insiders vs outsiders (Kendall's tau between pooled ppc rankings)")
-ins = d.place_id.str.contains("PerfilContratante")
-for t in TASKS:
-    a, b = ppc(d[ins & (d.task_type == t)], ["l1", "l2"]), ppc(d[~ins & (d.task_type == t)], ["l1", "l2"])
-    k = kendalltau(a[M], b[M])
-    print(f"{t:10s}: tau={k.statistic:.2f} (p={k.pvalue:.3f}); top insiders={SHORT.get(a.idxmax(), a.idxmax())}, "
-          f"top outsiders={SHORT.get(b.idxmax(), b.idxmax())} ({d[ins].place_id.nunique()} / {d[~ins].place_id.nunique()} tenders)")
 
 print("\n== Pairwise binomial tests on decisive judgments, per annotator (Holm correction, pairs with >= 5 decisive judgments)")
 test_rows = []

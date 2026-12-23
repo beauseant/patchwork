@@ -16,7 +16,9 @@ GATE: before trusting the gold numbers, the script recomputes BERT/Token against
 and compares them with the values stored in the results/final parquets (written by the
 extractor in Oct 2025). Max |diff| is printed; it must be ~0.
 
-Docs: the 39 tenders with reference objectives (block 1 = the 19 human-evaluated tenders, block 2 = 20 more).
+Docs: the 49 tenders with reference objectives (block 1 = the 19 tenders of the first-round human evaluation,
+block 2 = 20 more, block 3 = 10 of the 11 tenders added to the generative evaluation; the eleventh has no
+description of the contract object).
 Models: the 10 models of the paper (deepseek-r1-8b is skipped).
 
 Used for Table 5 and Fig. 5 of the paper (reference objectives) and for the title-reference values on
@@ -25,6 +27,7 @@ the 39 tenders. Usage (from ponte_experiments/):
      --results data/model_outputs/objective \
      --gold1   data/reference_objectives/block1.xlsx \
      --gold2   data/reference_objectives/block2.xlsx \
+     --gold3   data/reference_objectives/block3.xlsx \
      --out     automatic_metrics/results
 """
 import argparse, re
@@ -37,6 +40,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--results", required=True)
 ap.add_argument("--gold1", required=True)
 ap.add_argument("--gold2", required=True)
+ap.add_argument("--gold3", default=None, help="block 3 (second revision): the 11 tenders added to the generative evaluation; rows with annotatable=no are skipped")
 ap.add_argument("--out", default="gold_metrics_out")
 ap.add_argument("--device", default=None, help="e.g. cuda or cpu (default: bert_score's choice)")
 args = ap.parse_args()
@@ -122,7 +126,12 @@ def is_abstention(x):
 # ---------------------------------------------------------------------------
 g1 = pd.read_excel(args.gold1, sheet_name="objetivos").assign(block=1)
 g2 = pd.read_excel(args.gold2, sheet_name="objetivos").assign(block=2)
-gold = pd.concat([g1, g2], ignore_index=True)[["place_id", "doc_id", "block", "gold_objective", "source_lang"]]
+blocks = [g1, g2]
+if args.gold3:
+    g3 = pd.read_excel(args.gold3, sheet_name="objetivos").assign(block=3)
+    g3 = g3[g3["doc_id"].notna() & ~g3["annotatable"].astype(str).str.strip().str.lower().isin(["no", "n"])]
+    blocks.append(g3)
+gold = pd.concat(blocks, ignore_index=True)[["place_id", "doc_id", "block", "gold_objective", "source_lang"]]
 gold["place_id"] = gold["place_id"].astype(str)
 assert gold["gold_objective"].notna().all(), "empty gold objective"
 print("gold docs:", len(gold), gold.groupby("block").size().to_dict())
@@ -167,7 +176,7 @@ for m in PAPER_MODELS:
     print(f"done {m}")
 
 res = pd.DataFrame(rows)
-res.to_csv(out / "metrics_title_gold_39docs.csv", index=False)
+res.to_csv(out / ("metrics_title_gold_49docs.csv" if args.gold3 else "metrics_title_gold_39docs.csv"), index=False)
 
 G = pd.DataFrame(gate)
 G["both_nan"] = G["stored"].isna() & G["recomputed"].isna()
@@ -178,4 +187,4 @@ print("\n=== GATE: recomputed vs stored (title reference) ===")
 print(G.groupby("metric").agg(n=("absdiff", "size"), max_absdiff=("absdiff", "max"),
                                mean_absdiff=("absdiff", "mean"),
                                nan_mismatch=("nan_mismatch", "sum")).to_string())
-print(f"\nDone: {out}/ (metrics_title_gold_39docs.csv, gate_title_check.csv).")
+print(f"\nDone: {out}/ (metrics_title_gold_49docs.csv, gate_title_check.csv).")

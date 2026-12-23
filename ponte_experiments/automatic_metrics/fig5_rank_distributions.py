@@ -1,16 +1,17 @@
-#!/usr/bin/env python
 """
-Fig. 5 of the paper: per-model ranking distributions on the 19 tenders with human judgments, for the
-extractive and generative objectives.
+Fig. 5 of the paper: per-model ranking distributions on the tenders with human judgments (19 in the
+extractive task, 30 in the generative task).
   Human: per-tender ranks from the points per comparison of each annotator (ties -> average rank).
-  Metrics: per-tender ranks of ROUGE-L, BERTScore and Token F1 with the title (plain boxes) and the
-  reference objective (hatched boxes) as reference, and of output length.
+  Metrics: per-tender ranks of ROUGE-L, BERTScore and Token F1 with the title (plain boxes; all tenders
+  with human judgments) and the reference objective (hatched boxes; the tenders with a reference
+  objective, 29 of the 30 in the generative task), and of output length.
 Models are ordered by pooled human points per comparison.
 
-Inputs: annotations/objective_extraction/, automatic_metrics/results/metrics_title_gold_39docs.csv
+Inputs: annotations/objective_extraction/ (via human_evaluation/objective/pairs.py),
+        automatic_metrics/results/title_metrics_1000.csv, metrics_title_gold_49docs.csv
 Outputs: automatic_metrics/results/fig5_boxes_{extractive,generative}.{pdf,png}, fig5_medians.csv
 """
-import json
+import sys
 from pathlib import Path
 import matplotlib as mpl; mpl.use("Agg")
 import matplotlib.pyplot as plt
@@ -18,35 +19,16 @@ from matplotlib.patches import Patch
 import pandas as pd, numpy as np
 
 HERE = Path(__file__).resolve().parent
-ANN = HERE.parent / "annotations" / "objective_extraction"
 RES = HERE / "results"
-LABELS = ["A es mejor", "B es mejor", "Ambos son malos"]
+sys.path.insert(0, str(HERE.parent / "human_evaluation" / "objective"))
+from pairs import SHORT, load_comparisons  # noqa: E402
+
+d = load_comparisons()
+M = sorted(set(d.a) | set(d.b)); TK = ['extractive', 'generative']
+G = pd.read_csv(RES / 'metrics_title_gold_49docs.csv')
+T = pd.read_csv(RES / 'title_metrics_1000.csv').set_index('place_id')
 
 
-def load_labels(path):
-    text = Path(path).read_text(encoding="utf-8").strip()
-    try:
-        recs = json.loads(text); recs = recs if isinstance(recs, list) else [recs]
-    except json.JSONDecodeError:
-        recs = [json.loads(l) for l in text.splitlines() if l.strip()]
-    out = {}
-    for r in recs:
-        sel = r.get("label_annotations", {}).get("selected_model", {})
-        lab = next(iter(sel)) if isinstance(sel, dict) and sel else sel if isinstance(sel, str) else None
-        if lab in LABELS:
-            out[str(r.get("id") or r.get("place_id"))] = lab
-    return out
-
-
-d=pd.read_csv(ANN/"Selected_Comparisons.csv"); d['id']=d.id.astype(str)
-A={'falcon':'falcon3-10b-instruct-fp16','gpt-4o-mini':'gpt-4o-mini-2024-07-18'}
-SHORT={v:k for k,v in A.items()}
-d['a']=d.item_a_model.map(lambda m:A.get(m,m)); d['b']=d.item_b_model.map(lambda m:A.get(m,m))
-for k,f in [('l1','A1'),('l2','A2')]:
-    d[k]=d.id.map(load_labels(ANN/f'{f}.jsonl'))
-M=sorted(set(d.a)|set(d.b)); TK=['extractive','generative']
-G=pd.read_csv(RES/'metrics_title_gold_39docs.csv'); G=G[G.block==1]
-assert G.place_id.nunique()==19 and set(G.place_id)==set(d.place_id)
 def pts_n(sub,labs):
     p=pd.Series(0.,index=M); n=pd.Series(0.,index=M)
     for _,r in sub.iterrows():
@@ -63,7 +45,13 @@ def human_dist(t,lab):
         for m,r in s.rank(ascending=False,method='average').items(): dist[m].append(r)
     return dist
 def metric_dist(t,col):
-    W=G[G.task==t].pivot(index='place_id',columns='model',values=col)[M]
+    docs=list(d[d.task_type==t].place_id.unique())
+    if col.endswith('|gold'):   # reference objective: tenders with a reference
+        W=G[G.task==t].pivot(index='place_id',columns='model',values=col)
+        W=W[W.index.isin(docs)][M]
+    else:                       # title and length: all tenders with human judgments
+        met=col.split('|')[0]
+        W=T.loc[docs,[f'{m}_{t}_{met}' for m in M]]; W.columns=M
     assert W.notna().all().all()
     R=W.rank(axis=1,ascending=False,method='average'); return {m:R[m].tolist() for m in M}
 METRICS=[('ROUGE-L F1','rougeL_f1'),('BERTScore F1','bert_f1'),('Token F1','token_f1')]
