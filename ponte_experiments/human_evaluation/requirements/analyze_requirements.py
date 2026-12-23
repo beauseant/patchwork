@@ -10,7 +10,9 @@
 #   scoring 3/0 and 1+1, points per comparison (ppc); annotator rankings by position (ties broken by name)
 #   for Kendall tau; pooled ppc for model selection; bootstrap over tenders (10,000, seed 42);
 #   model-level alignment = Kendall tau_b between pooled ppc and per-model median metric over the records
-#   in which all ten models return a non-empty output.
+#   in which all ten models return a non-empty output; 95% interval from two independent bootstraps over
+#   tenders (2,000 resamples, seed 42 for each cell): one over the records of the reference sample in which
+#   all ten models return an output, one over the 19 tenders of the human evaluation.
 import sys, os, json, warnings
 warnings.filterwarnings("ignore")
 import numpy as np, pandas as pd
@@ -149,15 +151,28 @@ A = pd.read_csv(METRICS)
 A['model'] = A.model.replace({'llama3_1_8b': 'llama_3_1_8b', 'gpt_4o_mini': 'gpt-4o-mini'})
 MET = [('rouge_l_f1', 'ROUGE-L F1'), ('bert_f1', 'BERTScore F1'), ('token_f1', 'Token F1'), ('length_words', 'Length (words)')]
 rows7 = []
+pt_cat = {}
+for es, en, _, _ in CATS:
+    g = D[D.categoria == es]
+    pt = {t: pts_n(g[g.tender == t], ['l1', 'l2']) for t in tenders}
+    pt_cat[en] = (np.array([pt[t][0][M].values for t in tenders]), np.array([pt[t][1][M].values for t in tenders]))
 for _, en, task, _ in CATS:
     W = {met: A[A.task == task].pivot_table(index='record_id', columns='model', values=met)[M] for met, _ in MET}
     full = ((W['length_words'] > 0) & (W['bert_f1'] > 0)).all(axis=1)   # non-empty output with at least one token (excludes one control-character output)          # records in which all ten models return an output
+    Pm, Nm = pt_cat[en]
     for met, mn in MET:
         for variant, sel in [('all_ten_nonempty', full), ('all_records_empty0', slice(None))]:
             med = W[met][sel].median() if variant == 'all_ten_nonempty' else W[met].median()
             k = kendalltau(P[en][M], med[M])
-            rows7.append(dict(metric=mn, category=en, variant=variant, n_records=int(full.sum()) if variant == 'all_ten_nonempty' else len(W[met]),
-                              tau=k.statistic, p=k.pvalue))
+            row = dict(metric=mn, category=en, variant=variant, n_records=int(full.sum()) if variant == 'all_ten_nonempty' else len(W[met]),
+                       tau=k.statistic, p=k.pvalue)
+            if variant == 'all_ten_nonempty':
+                X = W[met][full].to_numpy(float); rng = np.random.default_rng(42); v = []
+                for _ in range(2000):
+                    j = rng.integers(0, len(X), len(X)); i = rng.integers(0, len(tenders), len(tenders))
+                    v.append(kendalltau(Pm[i].sum(0) / Nm[i].sum(0), np.median(X[j], 0)).statistic)
+                row['ci_lo'], row['ci_hi'] = np.nanpercentile(v, [2.5, 97.5])
+            rows7.append(row)
 T7 = pd.DataFrame(rows7); T7.to_csv(OUT + 'table7_alignment.csv', index=False)
 print('\n== Table 7 (pooled ppc vs per-model median)')
 print(T7.pivot_table(index=['metric', 'category'], columns='variant', values='tau', sort=False).round(3).to_string())
@@ -167,18 +182,19 @@ main = T7[T7.variant == 'all_ten_nonempty']
 tex7 = r"""\begin{table}[!ht]
 \small
 \centering
-\begin{tabular}{llc}
+\begin{tabular}{llcc}
 \toprule
-\textbf{Metric} & \textbf{Task} & \textbf{Kendall's $\tau_b$} \\
+\textbf{Metric} & \textbf{Task} & \textbf{Kendall's $\tau_b$} & \textbf{95\% CI} \\
 \midrule
 """
 for i, (mn, g) in enumerate(main.groupby('metric', sort=False)):
     if i: tex7 += "\\midrule\n"
     for j, r in enumerate(g.itertuples()):
-        tex7 += r"%s & %s & $%+.3f%s$ \\" % (mn if j == 0 else '', r.category, r.tau, star(r.p)) + "\n"
+        sig = '^{*}' if r.p < 0.05 and (r.ci_lo > 0 or r.ci_hi < 0) else ''
+        tex7 += r"%s & %s & $%+.3f%s$ & [$%+.2f$, $%+.2f$] \\" % (mn if j == 0 else '', r.category, r.tau, sig, r.ci_lo, r.ci_hi) + "\n"
 tex7 += r"""\bottomrule
 \end{tabular}
-\caption{\add{Alignment between automatic metrics and human rankings on requirements extraction: Kendall's $\tau_b$ between pooled human points per comparison and the per-model median metric ($n=10$ models; $^{*}p<0.05$, $^{**}p<0.01$, $^{***}p<0.001$, two-sided).}}
+\caption{Alignment between automatic metrics and human rankings on requirements extraction: Kendall's $\tau_b$ between pooled human points per comparison (19 tenders) and the per-model median metric against keyword-based PCAP excerpts (records in which all ten models return a non-empty output; $n=10$ models). 95\% intervals from two independent bootstraps over tenders (2\,000 resamples); $^{*}p<0.05$, two-sided, and interval excluding 0.}
 \label{tab:human_vs_automatic_updated}
 \end{table}
 """
