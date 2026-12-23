@@ -1,0 +1,9 @@
+module,label,kappa
+objectives,evidence,1.0
+objectives,abstains,1.0
+objectives,support,0.6907216494845361
+objectives,omission,0.40133037694013307
+requirements,evidence,0.5544554455445545
+requirements,abstains,0.7326732673267327
+requirements,support,0.2713178294573644
+requirements,omission,0.6112804878048781
